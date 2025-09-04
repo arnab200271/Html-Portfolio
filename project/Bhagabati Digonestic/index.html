@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bhagabati Daigonestic</title>
+    <!-- <======Bootstrap Css Cdn=========> -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+    <!-- <========FavICON=====================> -->
+    <link rel="icon" href="img/apple-touch-icon.png" type="image">
+    <!-- <======Main Css File========> -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- <========Swiper Css===============> -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <!-- <=======Font Aowsome=========> -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- <======Nav Bar========> -->
+    <!-- <======Start===========> -->
+    <header class="fixd_nav">
+      <nav class="navbar fixed-top navbar-expand-lg p-3">
+        <div class="container-fluid">
+          <a class="navbar-brand logo" href="#"><img src="img/logo.png" alt="logo..." class="log img-fluid " style="height: 50px;"></a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasNavbar"
+            aria-controls="offcanvasNavbar"
+          >
+            <span class="navbar-toggler-icon text-bg-light"></span>
+          </button>
+          <div
+            class="offcanvas offcanvas-end text-bg-dark"
+            tabindex="-1"
+            id="offcanvasNavbar"
+            aria-labelledby="offcanvasNavbarLabel"
+          >
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                <img src="img/logo.png" alt="logo..." class="log img-fluid " style="height: 50px;">
+              </h5>
+              <button
+                type="button"
+                class="btn-close text-bg-light"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="offcanvas-body navbar-collapse">
+              <ul
+                class="navbar-nav justify-content-end flex-grow-1 pe-5 align-items-center gap-3"
+              >
+                <li class="nav-item">
+                  <a class="nav-link nav_style active" href="#home" id="">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link nav_style text-nowrap"id="" href="#deparments"> Deparments</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link nav_style" href="#aboutus"id=""> About us</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link nav_style" id="" href="#help">Help</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link nav_style" id="" href="#">Contact</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link nav_btn" href="reg.html">Sign In</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- <====navbar end=======> -->
+    <!-- <====Hero Section=====> -->
+    <!-- <===Start======> -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div
+          class="row justify-content-center align-items-center flex-wrap-reverse"
+        >
+          <div class="col-md-7 d-flex flex-column align-items-center mt-5 py-5">
+            <div class="hero_text">
+              <h1 class="hero_heading">
+                We're <strong>determined</strong> for your
+                <strong>better life.</strong>
+              </h1>
+              <p class="hero_para">
+                You can get the care you need 24/7 – be it online or in person.
+                You will be treated by caring specialist doctors.
+              </p>
+              <button class="hero_btn">
+                <a href="#" class="hero_btn_text">Book Your Lab Test</a>
+              </button>
+            </div>
+          </div>
+          <div class="col-md-5 d-flex align-items-center mt-5 py-5">
+            <div class="hero_img">
+              <img src="img/hero.png" alt="Loading" class="img-fluid" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- <=======Hero Section end=========> -->
+    <!-- <=======Deparments=========> -->
+    <!-- <======Start=======> -->
+    
+      <section class="deparments_item" id="deparments">
+      <div class="container">
+        <div class="heading_bg_holder">
+          <h2 class="heading_txt">Our Deparments</h2>
+        </div>
+        <div
+          class="row justify-content-center align-items-center  text-center mt-5 py-5">
+          <div class="col-md-6 col-sm-auto gy-3">
+            <div class="row justify-content-lg-evenly justify-content-center align-items-center">
+              <div class="col-sm-4 ">
+                <div class="inner_img_text">
+                  <img src="img/neurology.png" alt="" class="img-fluid" />
+                  <p class="para">Neurology</p>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="inner_img_text">
+                  <img src="img/eye-care.png" alt="" class="img-fluid" />
+                  <p class="para">Eye-care</p>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="inner_img_text">
+                  <img src="img/cardiac.png" alt="" class="img-fluid" />
+                  <p class="para">Cardiac</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-sm-auto gy-3">
+            <div class="row justify-content-center align-items-center">
+              <div class="col-sm-4">
+                <div class="inner_img_text">
+                  <img src="img/heart.png" alt="" class="img-fluid" />
+                  <p class="para">Heart care</p>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="inner_img_text">
+                  <img src="img/osteoporosis.png" alt="" class="img-fluid" />
+                  <p class="para">Osteoporosis</p>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="inner_img_text">
+                  <img src="img/ent.png" alt="" class="img-fluid" />
+                  <p class="para">Ent</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="bg-color eye_bg_item" id="deparments">
+      <div class="bg_img_holder">
+        <div class="container">
+          <div class="row justify-content-center align-items-center mt-5">
+            <div class="col-md-5 d-flex align-items-center">
+              <img src="img/eye-care (1).png" alt="loading" class="img-fluid" />
+            </div>
+            <div
+              class="col-md-7 d-flex align-items-center flex-column flex-wrap gy-4"
+            >
+              <div class="inner_text_eye">
+                <h3 class="eye_heading">
+                  Eye Care with Top Professionals and In Budget.
+                </h3>
+                <p class="para">
+                  We've built a healthcare system that puts your needs first.
+                  For us, there is nothing more important than the health of you
+                  and your loved ones.
+                </p>
+                <button class="eye_btn">
+                  <a href="#" class="btn_text">Learn More</a>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- <=============End===============> -->
+    <!-- <=======About Page Start============> -->
+    <section class="about_page" id="aboutus">
+      <div class="container">
+        <div class="heading_bg_holder about_heading ">
+          <h2 class="heading_txt ">About Us</h2>
+        </div>
+        <div class="row justify-content-center align-items-center">
+          <div class="col-md-6">
+            <div class="about_textholder">
+              <h3 class="heading">
+                We are developing a healthcare system around you
+              </h3>
+              <p class="para">
+                We think that everyone should have easy access to excellent
+                healthcare. Our aim is to make the procedure as simple as
+                possible for our patients and to offer treatment no matter
+                where they are — in person or at their convenience.
+              </p>
+              <button class="about_btn">
+                <a href="#" class="btn_text">Learn More</a>
+              </button>
+            </div>
+          </div>
+          <div class="col-md-6 order-lg-1 mb-lg-0 mb-5 gy-5">
+            <img src="img/health-care.png" alt="loading" class="img-fluid" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- <=============End==================> -->
+    <!-- <=============Our Doctors Start ====================> -->
+    <section class="our_doctor container_first" id="help">
+      <div class="container p-4 ">
+        <div class="row justify-content-center align-items-center">
+          <div class="col-xl-12 d-flex align-items-center">
+            <div class="card__container swiper">
+              <div class="card__content">
+                 <div class="swiper-wrapper">
+                    <article class="card__article swiper-slide">
+                       <div class="card__image">
+                          <img src="img/jane.png" alt="image" class="card__img img-fluid">
+                          <div class="card__shadow"></div>
+                       </div>
+        
+                       <div class="card__data">
+                          <h3 class="card__name">Jane Flakis</h3>
+                          <p class="card__description">
+                            Gynaecology, Abenka Care, 
+                            Melbourne, Australia
+                            12 years experience
+                          </p>
+                           <a href="#" class="card__button">View More</a>
+                       </div>
+                    </article>
+        
+                    <article class="card__article swiper-slide">
+                       <div class="card__image">
+                          <img src="img/anita.png" alt="image" class="card__img img-fluid">
+                          <div class="card__shadow"></div>
+                       </div>
+        
+                       <div class="card__data">
+                          <h3 class="card__name">Anita Deshai</h3>
+                          <p class="card__description">
+                            Gynaecology, Abenka Care
+                            Melbourne, Australia
+                            12 years experience
+                            </p>
+                   <a href="#" class="card__button">View More</a>
+                       </div>
+                    </article>
+        
+                    <article class="card__article swiper-slide">
+                       <div class="card__image">
+                          <img src="img/leo-mario.png" alt="image" class="card__img img-fluid">
+                          <div class="card__shadow"></div>
+                       </div>
+        
+                       <div class="card__data">
+                          <h3 class="card__name">Leo Mario</h3>
+                          <p class="card__description">
+                                   Physiotherapy, FitCare 
+                                   Melbourne, Australia
+                                   25 years experience
+                          </p>
+                        <a href="#" class="card__button">View More</a>
+                       </div>
+                    </article>
+        
+                    <article class="card__article swiper-slide">
+                       <div class="card__image">
+                          <img src="img/anita.png" alt="image" class="card__img img-fluid">
+                          <div class="card__shadow"></div>
+                       </div>
+        
+                       <div class="card__data">
+                          <h3 class="card__name">Anita Deshai</h3>
+                          <p class="card__description">
+                            Pediatrics, Gochi Medicine
+                              Florida, United States
+                              10 years experience
+                          </p>
+                        <a href="#" class="card__button">View More</a>
+                       </div>
+                    </article>
+  
+                    <article class="card__article swiper-slide">
+                       <div class="card__image">
+                          <img src="img/jane.png" alt="image" class="card__img img-fluid">
+                          <div class="card__shadow"></div>
+                       </div>
+        
+                       <div class="card__data">
+                          <h3 class="card__name">Jane Flakis</h3>
+                          <p class="card__description">
+                            Gynaecology, Abenka Care
+                            Melbourne, Australia
+                            12 years experience.
+                          </p>
+        
+                          <a href="#" class="card__button">View More</a>
+                       </div>
+                    </article>
+                 </div>
+              </div>
+           <!-- Navigation buttons -->
+              <div class="swiper-button-next">
+                 <i class="ri-arrow-right-s-line"></i>
+              </div>
+              
+              <div class="swiper-button-prev">
+                 <i class="ri-arrow-left-s-line"></i>
+              </div>
+  
+              <!-- Pagination -->
+              <div class="swiper-pagination"></div>
+           </div>
+        </section>
+        </div>
+        </div>
+      </div>
+    </section>
+    <!-- <=======End=============> -->
+    <!-- <====People Who love us========> -->
+     <!-- <==========Start=============> -->
+       <section class="people_loveus" id="help">
+        <div class="container">
+          <div class="heading_bg_holder people_bg">
+            <h2 class="heading_txt">People who love us</h2>
+          </div>
+          <div class="slider_container bg-info bg-opacity-60 h-100 p-5 rounded-4 mt-5">
+            <div class="swiper mySwiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img src="img/people-who-loves.png" alt="" class="img-fluid">
+                  <h2 class="name_slider">Edward Newgate</h2>
+                  <h3 class="slider_text">Fantastic Response!
+                  </h3>
+                  <div class="icon"></div>
+                  <p class="para">This medical and health care facility distinguishes itself from the competition by providing technologically advanced medical and health care. A mobile app and a website are available via which you can easily schedule appointments, get online consultations, and see physicians, who will assist you through the whole procedure. And all of the prescriptions, medications, and other services they offer are 100% genuine, medically verified, and proved. I believe that the Livedoc staff is doing an outstanding job. Highly recommended their health care services.</p>
+                </div>
+                <div class="swiper-slide">
+                  <img src="img/anita.png" alt="" class="img-fluid">
+                  <h2 class="name_slider">Edward Newgate</h2>
+                  <h3 class="slider_text">Fantastic Response!
+                  </h3>
+                  <p class="para">This medical and health care facility distinguishes itself from the competition by providing technologically advanced medical and health care. A mobile app and a website are available via which you can easily schedule appointments, get online consultations, and see physicians, who will assist you through the whole procedure. And all of the prescriptions, medications, and other services they offer are 100% genuine, medically verified, and proved. I believe that the Livedoc staff is doing an outstanding job. Highly recommended their health care services.</p>
+                </div>
+                <div class="swiper-slide">
+                  <img src="img/jane.png" alt="" class="img-fluid">
+                  <h2 class="name_slider">Edward Newgate</h2>
+                  <h3 class="slider_text">Fantastic Response!
+                  </h3>
+                  <p class="para">This medical and health care facility distinguishes itself from the competition by providing technologically advanced medical and health care. A mobile app and a website are available via which you can easily schedule appointments, get online consultations, and see physicians, who will assist you through the whole procedure. And all of the prescriptions, medications, and other services they offer are 100% genuine, medically verified, and proved. I believe that the Livedoc staff is doing an outstanding job. Highly recommended their health care services.</p>
+                </div>
+              </div>
+            <div class="swiper-pagination"></div>
+              <div class="autoplay-progress">
+                <svg viewBox="0 0 48 48">
+                  <circle cx="24" cy="24" r="20"></circle>
+                </svg>
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+       </section>
+       <!-- <============End=============> -->
+        <!-- <=========Appointment==========> -->
+         <!-- <============Start==========> -->
+        <section class="outer_appointment py-5" id="help">
+          <div class="container">
+            <div class="bg_holder_form">
+            <div class="heading_bg_holder appointment_header ">
+              <h2 class="heading_txt">Appointment</h2>
+            </div>
+            <div class="row  mt-5">
+              <div class="col-lg-6 p-0 mb-5 z-index-2">
+               <img src="img/appointment.png" alt="loading..." class="img-fluid p-0">
+              </div>
+              <div class="col-lg-6 z-index-2">
+                <form action="#" class="row g-3">
+                 <div class="col-md-6 gy-3">
+                     <input type="text" class="form_control form_livedoc_control input_control" id="input_name" placeholder="Enter Your Name">
+                 </div>
+                 <div class="col-md-6 gy-3">
+                  <input type="tel" class="form_control form_livedoc_control input_control" id="input_phone" placeholder="Enter Your Number">
+                 </div>
+                 <div class="col-md-6 gy-3">
+                  <select name="form_select" class="form_select" id="inputcatagory">
+                    <option value="#" selected = "select">Catagory</option>
+                    <option value="#">Catagory1</option>
+                    <option value="#">Catagory2</option>
+                    <option value="#">Catagory3</option>
+                  </select>
+                 </div>
+                 <div class="col-md-6 gy-3">
+                  <input type="email" class="form_control form_livedoc_control" id="input_email" placeholder="Enter Your Email">
+                 </div>
+                 <div class="col-md-12 gy-3">
+                  <textarea name=""class="form_control form_livedoc_control" id="validationtextarea" placeholder="Message" style="height: 250px;" required></textarea>
+                 </div>
+                 <div class="col-12 gy-3 w-100">
+                  <div class="d_grid">
+                    <button class="form_button" type="submit">Sign In</button>
+                  </div>
+                 </div>
+                </form>
+              </div>
+            </div>
+          </div>
+          </div>
+        </section>
+        <!-- <==========End===============> -->
+         
+        <!-- <============Resecent Blog Post==============> -->
+         <!-- <=============Start======================> -->
+          <section class="blog" id="help">
+            <div class="container">
+              <div class=" heading_bg_holder  header_blog">
+                <h2 class="heading_txt">Recent Blog Post</h2>
+              </div>
+              <div class="bg_holder_blog">
+              <div class="row align-items-center justify-content-center py-5">
+                <div class="col-lg-6">
+                     <div class="row justify-content-center align-items-center">
+                      <div class="col-md-6 col-sm-6 mb-4">
+                        <div class="card_item shadow rounded-4 span-card h-100 overflow-hidden">
+                         <img src="img/covid-19.png" alt="img" class="img-fluid rounded-4 w-100">
+                         <div class="card_body">
+                           <span class="bottom_flex d-flex gap-5">
+                            <small class="text text-primary">Health</small>
+                            <small class="text text-secondary"><i class="fa-solid fa-calendar-days"></i> Nov 25,2021</small>
+                           </span>
+                           <h5 class="card_body_text">covid-19 the most up-to date information</h5>
+                           <a href="#" class="text_link">Read full article</a>
+                         </div>
+                        </div>
+                      </div>
+                      <div class="col-md-6 col-sm-6 mb-4">
+                        <div class="card_item shadow rounded-4 span-card h-100 overflow-hidden">
+                          <img src="img/laboratories.png" alt="img..." class="img-fluid rounded-4 w-100">
+                          <div class="card_body">
+                            <span class="bottom_flex d-flex gap-5">
+                             <small class="text text-primary">Lifestyle</small>
+                             <small class="text text-secondary"><i class="fa-solid fa-calendar-days"></i> Nov 25,2021</small>
+                            </span>
+                            <h5 class="card_body_text">importance of Accreditation for Laboratories</h5>
+                            <a href="#" class="text_link">Read full article</a>
+                          </div>
+                        </div>
+                      </div>
+                     </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="row justify-content-center align-items-center">
+                      <div class="col-md-6 col-sm-6 mb-4">
+                        <div class="card_item shadow rounded-4 span-card h-100 overflow-hidden">
+                          <img src="img/nicotine.png" alt="img..." class="img-fluid rounded-4 w-100">
+                          <div class="card_body">
+                            <span class="bottom_flex d-flex gap-5">
+                             <small class="text text-primary">Health</small>
+                             <small class="text text-secondary"><i class="fa-solid fa-calendar-days"></i> Nov 28,2021</small>
+                            </span>
+                            <h5 class="card_body_text">The danger of nicotine are addressed in depth</h5>
+                            <a href="#" class="text_link">Read full article</a>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col-md-6 col-sm-6 mb-4">
+                        <div class="card_item shadow rounded-4 span-card h-100 overflow-hidden">
+                          <img src="img/treatment.png" alt="img..." class="img-fluid rounded-4 w-100">
+                          <div class="card_body">
+                            <span class="bottom_flex d-flex gap-5">
+                             <small class="text text-primary">Health</small>
+                             <small class="text text-secondary"><i class="fa-solid fa-calendar-days"></i> Nov 30,2021</small>
+                            </span>
+                            <h5 class="card_body_text">Treatment of patients with diabates during COVID-19</h5>
+                            <a href="#" class="text_link">Read full article</a>
+                          </div>
+                        </div>
+                      </div>
+                     </div>
+                  </div>
+                </div>
+              </div>
+             </div>
+            </div>
+          </section>
+          <!-- <======Blog Post Card Section End======> -->
+          <!-- <=====Blog Post Section-2 Start======> -->
+
+           <!-- <==========Get an update every weeek========> -->
+            <section class="get_update">
+              <div class="bg_holder_three">
+                <img src="img/dot-bg.png" alt="#" class="img-fluid">
+              </div>
+              <div class="container">
+               <div class="row justify-content-center align-items-center">
+                    <div class="col-md-6">
+                     <div class="text_holder_three">
+                       <h3 class="fw-bold text-light">Get an update every week</h3>
+                       <p class="para text-light">Livedoc was created in order to improve the patient experience.
+                        Providing world-class tests, and a wide range of other services.</p>
+                     </div>
+                    </div>
+                    <div class="col-md-6 gy-5">
+                      <h5 class="mb-3 text-light text-start">SUBCRIBE TO NEWSLETTER</h5>
+                       <form action="#" class="row gx-2 gy-2 align-items-center">
+                        <div class="col">
+                          <div class="input_group_icon">
+                            <label for="input_emailCta" class="visually-hidden">Address</label>
+                            <input type="email" class="form_control form_livedoc_control" placeholder="Email" id="input_emailCta">
+                          </div>
+                        </div>
+                        <div class="ft_btn d-grid gap-3 col-sm-auto"><a href="#" class="button_sub">Subcribe</a></div>
+                       </form>
+                    </div>
+                  </div>
+                </div>
+              </section>
+        <!-- <============Blog Post End==============> -->
+           <!-- <======FOOTER SECTION START==============> -->
+            <footer class="footer_one">
+              <!-- <div class="bg_footer"><img src="img/dot-bg.png" alt="#" class="img-fluid"></div> -->
+              <div class="container">
+                <div class="row py-5 flex-wrap-reverse" >
+                  <div class="col-md-6 col-lg-6 order-0 order-sm-0 mb-4 ">
+                    <div class="outer_footer_control">
+                    <img src="img/logo.png" alt="logo..." class="log img-fluid " style="height: 50px;">
+                    <p class="para text-light  mt-4">The world's most trusted<br>
+                      telehealth company.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="row">
+                      <div class="col-sm-4 order-2 order-sm-2">
+                          <h6 class="footer_heading 1h-lg fw-bold text-light text-center">Departments</h6>
+                          <ul class="footer_item">
+                            <li class="1h-lg"><a href="#" class="text-light">Eye-care</a></li>
+                            <li class="1h-lg"><a href="#" class="text-light">Cardiac area</a></li>
+                            <li class="1h-lg"><a href="#" class="text-light">Heart Care</a></li>
+                          </ul>
+                          </div>
+                      <div class="col-sm-4 order-2 order-sm-2">
+                        <h6 class="footer_heading 1h-lg fw-bold text-light text-center">Departments</h6>
+                        <ul class="footer_item">
+                          <li class="1h-lg"><a href="#" class="text-light">Eye-care</a></li>
+                          <li class="1h-lg"><a href="#" class="text-light">Cardiac area</a></li>
+                          <li class="1h-lg"><a href="#" class="text-light">Heart Care</a></li>
+                        </ul>
+                      </div>
+                      <div class="col-sm-4 order-2 order-sm-2">
+                        <h6 class="footer_heading 1h-lg fw-bold text-light text-center">Departments</h6>
+                        <ul class="footer_item">
+                          <li class="1h-lg"><a href="#" class="text-light">Eye-care</a></li>
+                          <li class="1h-lg"><a href="#" class="text-light">Cardiac area</a></li>
+                          <li class="1h-lg"><a href="#" class="text-light">Heart Care</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div> 
+              <div class="footer_vector"><img src="img/footervector.png" alt=""></div>
+            </footer>
+            <section class="end_footer">
+              <div class="container">
+                <div class="row justify-content-center align-items-center">
+                  <div class="col-sm-12 text-center"><p class="para text-light">All rights Reserved © Bhagabati Daigonostic, 2024</p></div>
+                 </div>
+              </div>
+            </section>
+            <!-- <==========End==========> -->
+      <!-- <=======My Js ================> -->
+    <script src="js/script.js" defer></script>
+    <!-- <=====Bootstrap Js Cdn=======> -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+      crossorigin="anonymous"
+    ></script>
+    <!-- <============Swiper Js================> -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+     <!--=============== SWIPER JS ===============-->
+     <script src="assets/js/swiper-bundle.min.js"></script>
+
+     <!--=============== MAIN JS ===============-->
+     <script src="assets/js/main.js"></script>
+  </body>
+</html>

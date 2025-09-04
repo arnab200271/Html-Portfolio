@@ -1,0 +1,59 @@
+.footer_one {
+  height: auto;
+  width: 100%;
+  background-color: $second_color;
+  padding: 40px 0 20px 0;
+  position: relative;
+}
+.footer_one .bg_footer {
+  position: absolute;
+  left: 30px;
+}
+.footer_vector {
+  position: absolute;
+  bottom:0;
+  right: 0;
+  top: 186px;
+}
+.end_footer {
+  padding: 50px 0 20px 0;
+  background-color: $primari;
+}
+// <==========End================>
+@media screen and (max-width: 575px){
+
+  .footer_vector{
+    display: none;
+  }
+  .footer_one .footer_item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+.outer_footer_control{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+.outer_footer_control img{
+  position: relative;
+  top: 5px;
+}
+.footer_heading{
+  padding-left: 20px;
+}
+}
+@media screen and (max-width: 545px){
+  .outer_footer_control{
+    gap: 0;
+  }
+  .outer_footer_control img{
+    top: 0;
+  }
+}

@@ -1,0 +1,70 @@
+.hero {
+  height: auto;
+  width: 100%;
+  background-image: url(../img/hero-bg.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.hero_text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.hero_text .hero_heading {
+  font-size: 50px;
+  color: $primari;
+  max-width: 570px;
+  font-weight: 400;
+  font-family: "Poppins", sans-serif;
+}
+.hero_text .hero_para {
+  color: $second_color;
+  max-width: 561px;
+  line-height: 1.2em;
+  font-size: 20px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+}
+.hero_btn {
+  padding: 10px;
+  display: inline-block;
+  width: 250px;
+  height: 50px;
+  background-color: $primari;
+  font-family: "Poppins", sans-serif;
+  outline: none;
+  border: 1px solid $primari;
+  border-radius: 10px;
+  font-weight: bold;
+}
+.hero_btn:hover {
+  opacity: 0.5;
+  transition: 1s;
+}
+.hero_btn .hero_btn_text {
+  color: $White;
+}
+// <==================================>
+// <=====Responcive Area===============>
+@media screen and (max-width: 991px) {
+  .hero_text .hero_heading {
+    font-size: 40px;
+  }
+}
+@media screen and (max-width: 763px){
+  .hero_text{
+    text-align: center;
+    padding-bottom: 50px;
+  }
+  .hero_btn{
+    text-align: center;
+    margin: auto;
+  }
+}
+@media screen and (max-width: 395px){
+  .hero_text .hero_heading {
+    font-size: 35px;
+  }
+}
+// <===========================================>

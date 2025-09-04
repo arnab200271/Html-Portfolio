@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hansa online coaching</title>
+    <!-- <==Bootstrap Css===> -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+    <!-- <=CSS ONLY====> -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="lib/owlcarousel/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/smoothness/jquery-ui.css">
+    <!-- <=Font Aowsome=> -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- Top BAR -->
+    <section class="outer_bar container-fluid d-none d-lg-block">
+      <div class="row align-item-center py-4 px-lg-3">
+        <div class="col-lg-3">
+          <img src="img/logo.png" alt="" class="img-fluid" />
+        </div>
+        <div class="col-lg-3 text-end">
+         <div class="d-inline-flex align-items-center">
+            <i class="fa-solid fa-location-dot text-primary fs-3 mx-3"></i>
+            <div class="text-start">
+              <h6 class="fw-bold mb-1">Our Office</h6>
+              <small>776 House,Kangra(HP) India</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 text-end">
+          <div class="d-inline-flex align-items-center">
+            <i class="fa-solid fa-envelope text-primary mx-3 fs-3"></i>
+            <div class="text-start">
+              <h6 class="fw-bold mb-1">Email</h6>
+              <small><a href="email-to:info@hansals.in" class="fs-6 text-dark">info@hansals.in</a></small>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-3 text-end">
+          <div class="d-inline-flex align-items-center">
+            <i class="fa-solid fa-phone fs-3 mx-3 text-primary"></i>
+            <div class="text-start">
+              <h6 class="fw-bold mb-1">Call Us</h6>
+              <small><a href="tel:9002479442" class="fs-6 text-dark">+91-9002479442</a></small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- TOP BAR END -->
+     <!-- navbar -->
+      
+     <nav class="navbar bg-light  navbar-expand-lg border-top">
+      <div class="container-fluid">
+     <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Offcanvas</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body align-items-center">
+            <div class="dropdowun_menu">
+              <ul class="drop_menu pt-2">
+              <li class="nav-item dropdown fs-4 text-primary">
+                <i class="fa-solid fa-chevron-down text-primary nav-link mt-2 mx-1 fs-4 float-end"  data-bs-toggle="dropdown"  aria-expanded="false"></i>
+                <i class="fa-solid fa-book-open fs-4 text-primary"></i>
+                  Subjects
+             
+                <ul class="dropdown-menu outer_height">
+                  <li  class="drop_text sub"><a class="dropdown-item " href="#">Webdesign</a></li>
+                  <li class="drop_text"><a class="dropdown-item" href="#">App Design</a></li>
+                  <li class="drop_text"><a class="dropdown-item" href="#">Marketing</a></li>
+                  <li class="drop_text"><a class="dropdown-item" href="#">Resarch</a></li>
+                  <li class="drop_text"><a class="dropdown-item" href="#">SEO</a></li>
+                </li>
+                </ul>
+            </div>
+            <ul class="navbar-nav justify-content-center flex-grow-1 pe-5 gap-3">
+              <li class="nav-item">
+                <a class="nav-link active " aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="course.html">Courses</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="teacher.html">Teachers</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="blog.html">Blog</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Contatc Us</a>
+              </li>
+            </ul>
+            <div class="btn">
+              <button class="btn btn-primary text-white">Join Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+      <!-- navbarEnd -->
+       <!-- Carousel  Start-->
+       <div id="carouselExampleCaptions" class="carousel slide carousel-fade ca_control" data-bs-ride="carousel">
+        <ol class="carousel-indicators carousel_button">
+          <li  data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></li>
+          <li data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></li>
+          <li  data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></li>
+        </ol>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/car1 (1).jpg" class="d-block w-100 h-100 img-fluid" alt="...">
+            <div class="carousel-caption d-flex justify-content-center align-items-center carousel_text">
+              <div class="inner_text_ca">
+              <p class="fs-4 text-white">Best Online Courses</p>
+              <h1 class="text-uppercase mb-md-3 text-white display-3">Best Education From Your Home</h1>
+             <a href="#" class="first_btn">Leran More</a>
+            </div>
+            </div>
+          </div>
+          <div class="carousel-item active">
+            <img src="img/car1 (2).jpg" class="d-block w-100 h-100 img-fluid" alt="...">
+            <div class="carousel-caption d-flex justify-content-center align-items-center carousel_text">
+              <div class="inner_text_ca">
+              <p class="fs-4 text-white">Best Online Courses</p>
+              <h1 class="text-uppercase mb-md-3 text-white display-3">Best Education From Your Home</h1>
+             <a href="#" class="first_btn">Leran More</a>
+            </div>
+            </div>
+          </div>
+          <div class="carousel-item active"></div>
+            <img src="img/car1 (3).jpg" class="d-block w-100 h-100 img-fluid" alt="...">
+            <div class="carousel-caption d-flex justify-content-center align-items-center carousel_text">
+              <div class="inner_text_ca">
+                <p class="fs-4 text-white">Best Online Courses</p>
+                <h1 class="text-uppercase mb-md-3 text-white display-3">Best Education From Your Home</h1>
+               <a href="#" class="first_btn">Leran More</a>
+              </div>
+            </div>
+          </div>
+          </div>
+        </div>
+        </div>
+         <!-- Carousel  End-->
+          <!-- Catagory Start -->
+           <section class="container py-5 mt-5">
+            <div class="heading_sub text-center">
+              <h6 class="heading_txt">Subjects</h6>
+               <h2 class="heading_sub_two">Explore Top Subjects</h2>
+            </div>
+            <div class="row align-items-center mt-4 mb-4" >
+               <div class="col-lg-3 col-md-6 mb-4 " >
+                <div class="cat_item ">
+                  <img src="img/cat-1.jpg" alt="" class="img-fluid">
+                  <a  href="" class="cat_overlay">
+                  <h5 class="text-white fw-semibold">Development</h5> 
+                  <span class="text-white">10 Courses</span>
+                  </a>
+                </div>
+               </div>
+               <div class="col-lg-3 col-md-6 mb-4" >
+                <div class="cat_item ">
+                  <img src="img/cat-2.jpg" alt="" class="img-fluid">
+                   <a  href=""  class="cat_overlay">
+                      <h5 class="text-white fw-semibold">Game Dvelopment</h5> 
+                      <span class="text-white">10 Courses</span>
+                      </a>
+               </div>
+               </div>
+               <div class="col-lg-3 col-md-6 mb-4" >
+                <div class="cat_item ">
+                  <img src="img/cat-3.jpg" alt="" class="img-fluid ">
+                  <a  href=""  class="cat_overlay">
+                    <h5 class="text-white fw-semibold">Web Design</h5> 
+                    <span class="text-white">10 Courses</span>
+                    </a>
+                </div>
+               </div>
+               <div class="col-lg-3 col-md-6 mb-4" >
+                <div class="cat_item ">
+                  <img src="img/cat-4.jpg" alt="" class="img-fluid">
+                  <a  href="" class="cat_overlay">
+                    <h5 class="text-white fw-semibold">App Development</h5> 
+                    <span class="text-white">10 Courses</span>
+                    </a>
+                 </div>
+               </div>
+               <div class="col-lg-3 col-md-6 mb-4" >
+                <div class="cat_item ">
+                  <img src="img/cat-5.jpg" alt="" class="img-fluid ">
+                  <a href=""class="cat_overlay">
+                    <h5 class="text-white fw-semibold">Marketing</h5> 
+                    <span class="text-white">10 Courses</span>
+                    </a>
+                 </div>
+               </div>
+               <div class="col-lg-3 col-md-6 mb-4" >
+                <div class="cat_item ">
+                  <img src="img/cat-6.jpg" alt="" class="img-fluid ">
+                  <a  href="" class="cat_overlay">
+                    <h5 class="text-white fw-semibold">Resarch</h5> 
+                    <span class="text-white">10 Courses</span>
+                    </a>
+                 </div>
+               </div>
+               <div class="col-lg-3 col-md-6 mb-4" >
+                <div class="cat_item ">
+                  <img src="img/cat-7.jpg" alt="" class="img-fluid">
+                  <a  href="" class="cat_overlay">
+                    <h5 class="text-white fw-semibold">Content Writing</h5> 
+                    <span class="text-white">10 Courses</span>
+                  </a>
+                 </div>
+               </div>
+               <div class="col-lg-3 col-md-6 mb-4" >
+                <div class="cat_item ">
+                  <img src="img/cat-8.jpg" alt="" class="img-fluid ">
+                  <a  href=""  class="cat_overlay">
+                    <h5 class="text-white fw-semibold">SEO</h5> 
+                    <span class="text-white">10 Courses</span>
+                    </a>
+                 </div>
+               </div>
+            </div>
+           </section>
+           <!-- Catagory End -->
+            <!-- Course Start -->
+            <section class="container py-5 mt-5">
+              <div class="heading_sub text-center">
+                <h6 class="heading_txt">Subjects</h6>
+                 <h2 class="heading_sub_two">Explore Top Subjects</h2>
+              </div>
+              <div class="row justify-content-center align-items-center pt-2 mt-3">
+               <div class="col-lg-4 col-md-6 mb-4">
+                  <div class="rounded overflow-hidden mb-2 card_item">
+                    <img src="img/course-1.jpg" alt=""  class="img-fluid">
+                    <div class="bg-light p-4">
+                      <div class="d-flex justify-content-between align-items-center mb-3">
+                        <small class="m-0"><i class="fa-solid fa-users text-primary px-1"></i>25 Student</small>
+                        <small class="m-0"><i class="fa-solid fa-clock text-primary px-1"></i>01h 30m</small>
+                      </div>
+                       <a href="#" class="card_txt">Web Design and Development Courses For Beginner</a>
+                       <div class="border-top mt-3 pt-3">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                          <h6 class="m-0"><i class="fa-solid fa-star text-primary px-1"></i>4.5(250)</h6>
+                          <h5 class="m-0"><i class="fa-solid fa-indian-rupee-sign text-primary px-1"></i>999</h5>
+                        </div>
+                       </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                  <div class="rounded overflow-hidden mb-2 card_item">
+                    <img src="img/course-2.jpg" alt=""  class="img-fluid">
+                    <div class="bg-light p-4">
+                      <div class="d-flex justify-content-between align-items-center mb-3">
+                        <small class="m-0"><i class="fa-solid fa-users text-primary px-1"></i>25 Student</small>
+                        <small class="m-0"><i class="fa-solid fa-clock text-primary px-1"></i>01h 30m</small>
+                      </div>
+                       <a href="#" class="card_txt">Web Design and Development Courses For Beginner</a>
+                       <div class="border-top mt-3 pt-3">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                          <h6 class="m-0"><i class="fa-solid fa-star text-primary px-1"></i>4.5(250)</h6>
+                          <h5 class="m-0"><i class="fa-solid fa-indian-rupee-sign text-primary px-1"></i>999</h5>
+                        </div>
+                       </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                  <div class="rounded overflow-hidden mb-2 card_item">
+                    <img src="img/course-3.jpg" alt=""  class="img-fluid">
+                    <div class="bg-light p-4">
+                      <div class="d-flex justify-content-between align-items-center mb-3">
+                        <small class="m-0"><i class="fa-solid fa-users text-primary px-1"></i>25 Student</small>
+                        <small class="m-0"><i class="fa-solid fa-clock text-primary px-1"></i>01h 30m</small>
+                      </div>
+                       <a href="#" class="card_txt">Web Design in Figma For Beginner</a>
+                       <div class="border-top mt-3 pt-3">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                          <h6 class="m-0"><i class="fa-solid fa-star text-primary px-1"></i>4.5(250)</h6>
+                          <h5 class="m-0"><i class="fa-solid fa-indian-rupee-sign text-primary px-1"></i>999</h5>
+                        </div>
+                       </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                  <div class="rounded overflow-hidden mb-2 card_item">
+                    <img src="img/course-4.jpg" alt=""  class="img-fluid">
+                    <div class="bg-light p-4">
+                      <div class="d-flex justify-content-between align-items-center mb-3">
+                        <small class="m-0"><i class="fa-solid fa-users text-primary px-1"></i>25 Student</small>
+                        <small class="m-0"><i class="fa-solid fa-clock text-primary px-1"></i>01h 30m</small>
+                      </div>
+                       <a href="#" class="card_txt">Web Design And Development Courses For Beginner</a>
+                       <div class="border-top mt-3 pt-3">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                          <h6 class="m-0"><i class="fa-solid fa-star text-primary px-1"></i>4.5(250)</h6>
+                          <h5 class="m-0"><i class="fa-solid fa-indian-rupee-sign text-primary px-1"></i>999</h5>
+                        </div>
+                       </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                  <div class="rounded overflow-hidden mb-2 card_item">
+                    <img src="img/course-5.jpg" alt=""  class="img-fluid">
+                    <div class="bg-light p-4">
+                      <div class="d-flex justify-content-between align-items-center mb-3">
+                        <small class="m-0"><i class="fa-solid fa-users text-primary px-1"></i>25 Student</small>
+                        <small class="m-0"><i class="fa-solid fa-clock text-primary px-1"></i>01h 30m</small>
+                      </div>
+                       <a href="#" class="card_txt">Web Design And Development Courses For Beginner</a>
+                       <div class="border-top mt-3 pt-3">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                          <h6 class="m-0"><i class="fa-solid fa-star text-primary px-1"></i>4.5(250)</h6>
+                          <h5 class="m-0"><i class="fa-solid fa-indian-rupee-sign text-primary px-1"></i>999</h5>
+                        </div>
+                       </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                  <div class="rounded overflow-hidden mb-2 card_item">
+                    <img src="img/course-6.jpg" alt=""  class="img-fluid">
+                    <div class="bg-light p-4">
+                      <div class="d-flex justify-content-between align-items-center mb-3">
+                        <small class="m-0"><i class="fa-solid fa-users text-primary px-1"></i>25 Student</small>
+                        <small class="m-0"><i class="fa-solid fa-clock text-primary px-1"></i>01h 30m</small>
+                      </div>
+                       <a href="#" class="card_txt">Web Design And Development Courses For Beginner</a>
+                       <div class="border-top mt-3 pt-3">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                          <h6 class="m-0"><i class="fa-solid fa-star text-primary px-1"></i>4.5(250)</h6>
+                          <h5 class="m-0"><i class="fa-solid fa-indian-rupee-sign text-primary px-1"></i>999</h5>
+                        </div>
+                       </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              </section>
+             <!-- Course End -->
+              <!-- REG SECTION START -->
+               <section class="container-fluid bg_holder py-5 pb-4">
+                 <div class="row align-items-center justify-content-center mx-5">
+                      <div class="col-lg-7 mb-lg-0">
+                         <div class="mb-4 inner_text_reg">
+                           <h6>Need Any Courses</h6>
+                           <h3>50% off for new students</h3>
+                            </div>
+                           <p class="para text-white fs-4">Get register for any courses right now and avail 50 % discount on courses fee on any courses of your choice</p>
+                            <ul class="list_item mt-3 list-inline">
+                             <li class="text-white py-2"><i class="fa-solid fa-check text-primary px-2"></i>Liftime access to courses</li>
+                             <li class="text-white py-2"><i class="fa-solid fa-check text-primary px-2"></i>access on any device</li>
+                             <li class="text-white py-2"><i class="fa-solid fa-check text-primary px-2"></i>menotor support on each courses</li>
+                            </ul>
+                      </div>
+                      <div class="col-lg-5 p-4">
+                        <div class="card rounded card ">
+                          <div class="card-header bg-light text-center p-3">
+                            <h3 class="text-black fw-semibold fs-2">Sign Up Now</h3>
+                          </div>
+                          <div class="card-body bg-primary">
+                            <form action="" class="row align-items-center">
+                              <div class="col-lg-3 w-100 mb-2 py-2">
+                                <input type="text" placeholder="Enter Your Name" class="form-control p-3" required>
+                              </div>
+                              <div class="col-lg-3 w-100 mb-2 py-2">
+                                <input type="email" placeholder="Enter Your Email" class="form-control p-3" required>
+                              </div>
+                              <div class="col-lg-3 w-100 mb-2 py-2">
+                               <select name="Course" id="Subject_select" class="form-control p-3">
+                                <option value="Select">Select Courses</option>
+                                <option value="Webdesign">Webdesign</option>
+                                <option value="Webdesign">Webdevelopment</option>
+                                <option value="App Developement">App Developement</option>
+                                <option value="Marketing">Marketing</option>
+                                <option value="SEO">SEO</option>
+                               </select>
+                              </div>
+                              <div class="col-lg-3 w-100 mb-2 py-2">
+                                <input type="submit" class="form-control p-3 bg-dark text-white fs-4">
+                              </div>
+                            </form>
+                          </div>
+                        </div>
+                      </div>
+                 </div>
+               </section>
+               <!-- REG END -->
+            <!-- TEAM START -->
+            <section class="container pt-5 mt-5">
+              <div class="heading_sub text-center">
+                <h6 class="heading_txt">Teachers</h6>
+                 <h2 class="heading_sub_two">Meet our Teachers</h2>
+              </div>
+              <div class="row align-items-center py-3 mt-4">
+                <div class="col-lg-3 col-md-6 text-center">
+                  <div class="team_item rounded overflow-hidden mb-4">
+                    <div class="position-relative team_img">
+                    <img src="img/team-1.jpg" alt="" class="img-fluid">
+                     <div class="hover_item">
+                      <a href="" class="btn btn-outline-light mx-1"><i class="fa-brands fa-twitter"></i></a>
+                      <a href="" class="btn btn-outline-light mx-1"><i class="fa-brands fa-facebook"></i></a>
+                      <a href="" class="btn btn-outline-light mx-1"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                    <div class="bg-secondary bg-opacity-25 p-4">
+                       <h5 class="text-dark fw-semibold">Rekha Thakur</h5>
+                       <p class="text-dark m-0">Webdesigner</p>
+                    </div>
+                  </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6 text-center">
+                  <div class="team_item rounded overflow-hidden mb-4">
+                    <div class="position-relative team_img">
+                    <img src="img/team-2.jpg" alt="" class="img-fluid">
+                     <div class="hover_item">
+                      <a href="" class="btn btn-outline-light mx-1"><i class="fa-brands fa-twitter"></i></a>
+                      <a href="" class="btn btn-outline-light mx-1"><i class="fa-brands fa-facebook"></i></a>
+                      <a href="" class="btn btn-outline-light mx-1"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                    <div class="bg-secondary bg-opacity-25 p-4">
+                       <h5 class="text-dark fw-semibold">Rajat Sharma</h5>
+                       <p class="text-dark m-0">Webdeveloper</p>
+                    </div>
+                  </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6 text-center">
+                  <div class="team_item rounded overflow-hidden mb-4">
+                    <div class="position-relative team_img">
+                    <img src="img/team-3.jpg" alt="" class="img-fluid">
+                     <div class="hover_item">
+                      <a href="" class="btn btn-outline-light mx-1"><i class="fa-brands fa-twitter"></i></a>
+                      <a href="" class="btn btn-outline-light mx-1"><i class="fa-brands fa-facebook"></i></a>
+                      <a href="" class="btn btn-outline-light mx-1"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                    <div class="bg-secondary bg-opacity-25 p-4">
+                       <h5 class="text-dark fw-semibold">Mandep Kaur</h5>
+                       <p class="text-dark m-0">PHP Trainer</p>
+                    </div>
+                  </div>
+                  </div>
+                </div>
+                <div class="col-lg-3 col-md-6 text-center">
+                  <div class="team_item rounded overflow-hidden mb-4">
+                    <div class="position-relative team_img">
+                    <img src="img/team-4.jpg" alt="" class="img-fluid">
+                     <div class="hover_item">
+                      <a href="" class="btn btn-outline-light mx-1"><i class="fa-brands fa-twitter"></i></a>
+                      <a href="" class="btn btn-outline-light mx-1"><i class="fa-brands fa-facebook"></i></a>
+                      <a href="" class="btn btn-outline-light mx-1"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                    <div class="bg-secondary bg-opacity-25 p-4">
+                       <h5 class="text-dark fw-semibold">Manish Thakur</h5>
+                       <p class="text-dark m-0">Marketing Trainer</p>
+                    </div>
+                  </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+             <!-- TEAM END -->
+              <!-- TESTIMONAL START -->
+              <section class="container pt-5 mt-5 mb-2">
+                <div class="heading_sub text-center">
+                  <h6 class="heading_txt">Testimonial</h6>
+                   <h2 class="heading_sub_two">What Say Our Students</h2>
+                </div>
+                <div class="row justify-content-center align-items-center">
+                  <div class="col-lg-8 mb-4 mt-5">
+                      <div class="owl-carousel testimonial-carousel">
+                       <div class="text-center">
+                        <i class="fa-solid fa-quote-left text-primary fs-1 mb-2"></i>
+                        <h5>Best course are available at Hansa and mentor support for each courses is an additional benifit for me they makes learing more easy</h5>
+                        <img src="img/testimonial-1.jpg" alt="" class=" mx-auto mb-3">
+                        <h5>Vikash Katoch</h5>
+                        <span>Student</span>
+                       </div>
+                       <div class="text-center">
+                        <i class="fa-solid fa-quote-left text-primary fs-1 mb-2"></i>
+                        <h5>Best course are available at Hansa and mentor support for each course is an additional benifit for me they makes learing more easy</h5>
+                        <img src="img/testimonial-2.jpg" alt="" class=" mx-auto mb-3">
+                        <h5>Sulekha</h5>
+                        <span>PHP Student</span>
+                       </div>
+                       <div class="text-center">
+                        <i class="fa-solid fa-quote-left text-primary fs-1 mb-2"></i>
+                        <h5>Best course are available at Hansa and mentor support for each course is an additional benifit for me they makes learing more easy</h5>
+                        <img src="img/testimonial-3.jpg" alt="" class=" mx-auto mb-3">
+                        <h5> Monmahan Sign</h5>
+                        <span>PHP Student</span>
+                       </div>
+                       <div class="text-center">
+                        <i class="fa-solid fa-quote-left text-primary fs-1 mb-2"></i>
+                        <h5>Best course are available at Hansa and mentor support for each course is an additional benifit for me they makes learing more easy</h5>
+                        <img src="img/testimonial-4.jpg" alt="" class=" mx-auto mb-3">
+                        <h5>Ayush Thakur</h5>
+                        <span> PHP Student</span>
+                       </div>
+                      </div>
+                      </div>
+                    </div>
+                </div>
+              </section>
+               <!-- TESTIMONIAL END -->
+              
+               <!-- BLOG START -->
+               <section class="container pt-5 mt-5 ">
+                <div class="heading_sub text-center">
+                  <h6 class="heading_txt">Blog</h6>
+                   <h2 class="heading_sub_two">Latest From Our Blog</h2>
+                </div>
+                <div class="row">
+                  <div class="col-lg-4 mb-4 mt-4">
+                   <div class="blog_item position-relative   overflow-hidden mb-2">
+                    <img src="img/blog-1.jpg" alt="" class="img-fluid">
+                    <a href="#" class="text_overlay_blog p-4">
+                     <h5 class="fw-semibold text-white">Best IDE for Developement in 2024</h5>
+                     <small class="text-warning">September 16,2024</small>
+                    </a>
+                  </div>
+                  </div>
+                  <div class="col-lg-4 mb-4 mt-4">
+                    <div class="blog_item position-relative   overflow-hidden mb-2">
+                     <img src="img/blog-2.jpg" alt="" class="img-fluid ">
+                     <a href="#" class="text_overlay_blog p-4">
+                      <h5 class="fw-semibold text-white">Best IDE for Developement in 2024</h5>
+                      <small class="text-warning">September 16,2024</small>
+                     </a>
+                   </div>
+                   </div>
+                   <div class="col-lg-4 mb-4 mt-4">
+                    <div class="blog_item position-relative   overflow-hidden mb-2">
+                     <img src="img/blog-3.jpg" alt="" class="img-fluid ">
+                     <a href="#" class="text_overlay_blog p-4">
+                      <h5 class="fw-semibold text-white">Best IDE for Developement in 2024</h5>
+                      <small class="text-warning">September 16,2024</small>
+                     </a>
+                   </div>
+                   </div>
+                </div>
+              </section>
+                <!-- BLOG END -->
+                 <!-- FOOTER START -->
+                  <section class="container-fluid bg-dark text-white py-5 px-lg-5 px-sm-3">
+                    <div class="row ">
+                      <div class="col-lg-7 col-md-6">
+                        <div class="row">
+                          <div class="col-md-6 mt-3">
+                            <h5 class="text-primary text-uppercase mb-4"   style="letter-spacing: 5px;">get in touch</h5>
+                            <p class="mt-2"><i class="fa-solid fa-location-dot mx-2"></i>776 Street Kangra (HP) India</p>
+                            <p><i class="fa-solid fa-phone mx-2"></i>+91-9002479442</p>
+                            <p><i class="fa-solid fa-envelope mx-2"></i> info@hansals.in</p>
+                            <div class="d-flex justify-content-start gap-3">
+                             <a href="" class="btn btn-outline-light"><i class="fa-brands fa-twitter"></i></a>
+                             <a href="" class="btn btn-outline-light"><i class="fa-brands fa-instagram"></i></a>
+                             <a href="" class="btn btn-outline-light"><i class="fa-brands fa-facebook"></i></a>
+                             <a href="" class="btn btn-outline-light"><i class="fa-brands fa-linkedin"></i></a>
+                            </div>
+                          </div>
+                          <div class="col-md-6 mt-3">
+                            <h5 class="text-primary text-uppercase mb-4"   style="letter-spacing: 5px;">Our courses</h5>
+                            <div class="d-flex flex-column justify-content-start gap-2">
+                              <a href="" class="text-white"><i class="fa-solid fa-angle-right mx-2"></i>Web design</a>
+                              <a href="" class="text-white"><i class="fa-solid fa-angle-right mx-2"></i>Webdevelopment</a>
+                              <a href="" class="text-white"><i class="fa-solid fa-angle-right mx-2"></i>App Developement</a>
+                              <a href="" class="text-white"><i class="fa-solid fa-angle-right mx-2"></i>Marketing</a>
+                              <a href="" class="text-white"><i class="fa-solid fa-angle-right mx-2"></i>SEO</a>
+                            </div>
+                          </div>
+                        </div>
+                       </div>
+                       <div class=" col-md-12 col-lg-5 mb-5 mt-3 ">
+                        <h5 class="text-primary text-uppercase mb-4"   style="letter-spacing: 5px;">Our courses</h5>
+                        <p>Subscribe to us for latest updates new course lounch offers and more update yourself with latest trends</p>
+                        <form action="">
+                          <div class="w-100 d-flex">
+                           <input type="email" class="form-control border-light rounded-0" placeholder="Email Here.... ">
+                          <button class="btn btn-primary p-3 rounded-0"><a href="" class="text-white">Subscribe</a></button> 
+                          </div>
+                        </form>
+                       </div>
+                      </div>
+                    </section>
+                    <section class="container-fluid bg-dark text-white py-5 px-lg-5 px-sm-3 border-top">
+                      <div class="row justify-content-between align-items-center">
+                        <div class="col-lg-6 text-center text-md-start  mb-md-0">
+                         <p class="fs-6">&copy;<a href="">HANSA Learing School's</a>.ALL Right Reserved . </p>
+                        </div>
+                        <div class="col-lg-6 text-center text-md-end mb-4 mb-md-0">
+                           <ul class=" nav d-inline-flex text-md-center">
+                             <li class="nav-item py-0"><a href="" class="text-white nav-link">Privecy Policy</a></li>
+                             <li class="nav-item py-0"><a href="" class="text-white nav-link">Terms and Condition</a></li>
+                             <li class="nav-item py-0"><a href="" class="text-white nav-link">FAQ</a></li>
+                             <li class="nav-item py-0"><a href="" class="text-white nav-link">HELP</a></li>
+                           </ul>
+                        </div>
+                      </div>
+                    </section>
+                  <!-- FOOTER END -->
+                   <!-- BACK TO TOP -->
+                    <a href="" class="back_to_top"><i class="fa-solid fa-angles-up"></i></a>
+                    <!-- END -->
+    <!-- <==Bootstrap js bundle==> -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+      crossorigin="anonymous"
+    ></script>
+    <!-- <=JAVSCRIPT==> -->
+    <script src="js/script.js"></script>
+     <!-- libery -->
+     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <script>
+    $(document).ready(function(){
+      $(".testimonial-carousel").owlCarousel({
+        autoplay:true,
+        smartSpeed:1500,
+        dots:true,
+        loop:true,
+        items:1
+      })
+      // <back to top>
+        $(window).scroll(function(){
+           if($(this).scrollTop()>100){
+            $(".back_to_top").fadeIn("slow")
+           }else{
+            $(".back_to_top").fadeOut("slow")
+           }
+        })
+        $(".back_to_top").click(function(){
+          $("html,body").animate({scrollTop:0},1500, "easeInOutExpo")
+          return false
+        })
+    })
+  </script>
+   <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+   <script src="lib/easing/easing.min.js"></script>
+  </body>
+</html>

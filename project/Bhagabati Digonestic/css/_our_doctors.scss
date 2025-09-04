@@ -1,0 +1,146 @@
+// <======Page Swiper========>
+/*=============== CARD ===============*/
+.container_first {
+  padding: 60px 0 60px 0;
+  margin: 100px 0 50px 0;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.card {
+  &__container {
+    padding-block: 5rem;
+  }
+  &__content {
+    margin-inline: 1.75rem;
+    border-radius: 1.25rem;
+    overflow: hidden;
+  }
+  &__article {
+    border-radius: 1.25rem;
+    overflow: hidden;
+  }
+  &__image {
+    position: relative;
+    background-color: $--first-color-light;
+    padding-top: 1.5rem;
+    margin-bottom: -0.75rem;
+  }
+  &__data {
+    background-color: $--container-color;
+    padding: 1.5rem 2rem;
+    border-radius: 1rem;
+    text-align: center;
+    position: relative;
+    z-index: 10;
+  }
+  &__img {
+    width: 40%;
+    margin: 0 auto;
+    position: relative;
+    z-index: 5;
+    bottom: 15px;
+  }
+  &__shadow {
+    width: 200px;
+    height: 200px;
+    background-color: $--first-color-alt;
+    border-radius: 50%;
+    position: absolute;
+    top: 3.75rem;
+    left: 0;
+    right: 0;
+    margin-inline: auto;
+    filter: blur(45px);
+  }
+  &__name {
+    font-size: 25px;
+    color: $--second-color;
+    margin-bottom: 0.75rem;
+  }
+  &__description {
+    font-weight: 500;
+    margin-bottom: 1.75rem;
+    color: $White;
+  }
+  &__button {
+    display: inline-block;
+    background-color: $--first-color;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.25rem;
+    color: $--dark-color;
+    font-weight: 600;
+  }
+  &__button:hover {
+    color: $--white-color;
+  }
+}
+
+/* Swiper class */
+.swiper-button-prev:after,
+.swiper-button-next:after {
+  content: "";
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  width: initial;
+  height: initial;
+  font-size: 3rem;
+  color: $--second-color;
+  display: none;
+}
+
+.swiper-button-prev {
+  left: 0;
+}
+
+.swiper-button-next {
+  right: 0;
+}
+
+.swiper-pagination-bullet {
+  background-color: hsl(212, 32%, 40%);
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: $--second-color;
+}
+
+/*=============== BREAKPOINTS ===============*/
+/* For small devices */
+@media screen and (max-width: 320px) {
+  .card__data {
+    padding: 1rem;
+  }
+}
+
+/* For medium devices */
+@media screen and (min-width: 768px) {
+  .card__content {
+    margin-inline: 3rem;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    display: block;
+  }
+}
+
+/* For large devices */
+@media screen and (min-width: 1120px) {
+  .card__container {
+    max-width: 1120px;
+  }
+
+  .swiper-button-prev {
+    left: -1rem;
+  }
+  .swiper-button-next {
+    right: -1rem;
+  }
+}
+// <===============End================>

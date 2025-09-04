@@ -1,0 +1,117 @@
+.fixd_nav {
+  position: fixed;
+  width: 100%;
+  height: 85px;
+  padding: 20px;
+  top: 0;
+  z-index: 1000;
+}
+// <====on scroll active bg=======>
+.sticky {
+  background: rgba(26, 25, 25, 0.2);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  
+  
+  .nav_style {
+    font-size: 17px;
+    color: $White;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    letter-spacing: 1.1px;
+    position: relative;
+  }
+  .nav_btn {
+    border: 1px solid $White;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    color: $White;
+    width: 80px;
+    text-align: center;
+  }
+}
+.nav_style {
+  font-size: 17px;
+  color: $navlinks_color;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  letter-spacing: 1.1px;
+  position: relative;
+}
+.nav_style::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: $White;
+  border-radius: 5px;
+  transform: scaleX(0);
+  bottom: 5px;
+  left: 0;
+  transform-origin: bottom right;
+  transition: transform 0.3s ease-in-out;
+}
+.nav_style:hover:after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+// <=====Bootstrap Active Class=========>
+.navbar-nav .nav-link.active, .navbar-nav .show>.nav-link {
+  color:$text_crimson;
+}
+.nav_style:hover {
+  color: $second_color;
+}
+.nav_btn {
+  border: 1px solid $primari;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  color: $primari;
+  width: 80px;
+  text-align: center;
+}
+.nav_btn:hover {
+  background-color: $primari;
+  transition: 1s;
+  color: $White;
+}
+// <==================================>
+// <============Bootstrap Special Class========>
+.navbar>.container, .navbar>.container-fluid, .navbar>.container-lg, .navbar>.container-md, .navbar>.container-sm, .navbar>.container-xl, .navbar>.container-xxl {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+}
+.offcanvas {
+  position: fixed;
+  bottom: 0;
+  z-index: var(--bs-offcanvas-zindex);
+  display: flex;
+  flex-direction: column;
+  max-width: 100%;
+  height: 100vh;
+  color: var(--bs-offcanvas-color);
+  visibility: hidden;
+  background-color: var(--bs-offcanvas-bg);
+  background-clip: padding-box;
+  outline: 0;
+  transition: transform .3s ease-in-out;
+}
+// <============Responcive Area===============>
+@media screen and (max-width: 991px){
+  .nav_style{
+    color: $White;
+  }
+  .nav_btn{
+    border: 1px solid $White;
+    color: $White;
+  }
+}
+@media screen and (max-width: 349px){
+  .fixd_nav .logo{
+    display: none;
+  }
+}

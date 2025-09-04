@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Food-Bazzar</title>
+    <!-- Local Css -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Vendor Css -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+    <!-- <======================================> -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- <======================================> -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/flickity/3.0.0/flickity.min.css"
+      integrity="sha512-fJcFDOQo2+/Ke365m0NMCZt5uGYEWSxth3wg2i0dXu7A1jQfz9T4hdzz6nkzwmJdOdkcS8jmy2lWGaRXl+nFMQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- <================Offcanvas Cart Start================> -->
+    <section class="container-fluid">
+      <div
+        class="offcanvas offcanvas-end"
+        tabindex="-1"
+        id="offcanvasCart"
+        aria-labelledby="offcanvasExampleLabel"
+      >
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title text-warning" id="offcanvasExampleLabel">
+            FOOD-BAZAR
+          </h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="offcanvas"
+            aria-label="Close"
+          ></button>
+        </div>
+        <div class="offcanvas-body">
+          <div class="order-md-last">
+            <h4
+              class="d-flex justify-content-center align-items-center mb-3 gap-3"
+            >
+              <span class="text-warning">Your Cart</span>
+              <span class="badge rounded-pill bg-warning text-white">3</span>
+            </h4>
+            <ul class="list-group mb-3">
+              <li
+                class="list-group-item d-flex justify-content-between lh-1 align-items-center"
+              >
+                <div class="d-flex flex-column justify-content-center">
+                  <h6 class="my-0">Amul Paneer</h6>
+                  <small class="text-secondary">Amul Masala Paneer</small>
+                </div>
+                <span>₹120</span>
+              </li>
+              <li
+                class="list-group-item d-flex justify-content-between lh-1 align-items-center"
+              >
+                <div class="d-flex flex-column justify-content-center">
+                  <h6 class="my-0">safal Pees</h6>
+                  <small class="text-secondary">Safal frozen Pees</small>
+                </div>
+                <span>₹80</span>
+              </li>
+              <li
+                class="list-group-item d-flex justify-content-between lh-1 align-items-center"
+              >
+                <div class="d-flex flex-column justify-content-center">
+                  <h6 class="my-0">Kissan Ketchup</h6>
+                  <small class="text-secondary">Kissan Ketchup Pouch</small>
+                </div>
+                <span>₹150</span>
+              </li>
+              <li
+                class="list-group-item d-flex justify-content-between lh-1 align-items-center"
+              >
+                <div class="d-flex flex-column justify-content-center">
+                  <h6 class="my-0">Total (INR)</h6>
+                </div>
+                <strong>₹250</strong>
+              </li>
+            </ul>
+            <button class="btn btn-lg bg-warning text-white rounded w-100">
+              Continue to cheakout
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="container-fluid">
+      <div
+        class="offcanvas offcanvas-end"
+        tabindex="-1"
+        id="offcanvasSearch"
+        aria-labelledby="offcanvasExampleLabel"
+      >
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title text-warning" id="offcanvasExampleLabel">
+            FOOD-BAZAR
+          </h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="offcanvas"
+            aria-label="Close"
+          ></button>
+        </div>
+        <div class="offcanvas-body">
+          <div class="order-md-last">
+            <h4
+              class="d-flex justify-content-center align-items-center mb-3 gap-3"
+            >
+              <span class="text-primary">Search</span>
+            </h4>
+            <form action="">
+              <div class="input-group mb-3">
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="What are you find?"
+                  aria-label="Recipient's username"
+                  aria-describedby="basic-addon2"
+                />
+                <span class="input-group-text btn btn-dark" id="basic-addon2"
+                  >Search</span
+                >
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- <===================Offcanvas End==================> -->
+    <header class="container-fluid">
+      <div class="row border-bottom py-3">
+        <div class="col-lg-3 col-sm-4 text-center text-sm-start">
+               <a href="index.html">
+                <img src="img/logo.png" alt="loading.." class="img-fluid">
+               </a>
+        </div>
+        <div class="col-lg-5 col-sm-6 offset-2 offset-md-0 d-none d-lg-block">
+            <div class="row serach-bar bg-light p-2 my-2 bg-light rounded-4 justify-content-center align-items-center">
+               <div class="col-md-4 d-none d-md-block">
+                <select name="cat" id="cat" class="bg-transparent border-0">
+                  <option value="All Catagory">All Catagory</option>
+                  <option value="Grocery">Grocery</option>
+                  <option value="Drinks">Drinks</option>
+                  <option value="Bakery">Bakery</option>
+                </select>
+               </div>
+               <div class="col-md-7 col-11">
+                <form action="">
+                  <input type="text" class="form-control border-0 bg-transparent" placeholder="Serach for more then 2000 product ">
+                </form>
+               </div>
+               <div class="col-md-1">
+                <span class="search_icon"><i class="fa-solid fa-magnifying-glass"></i></span> 
+               </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-sm-8 d-flex justify-content-center align-items-center gap-3">
+          <div class="text-end d-none d-xl-block">
+            <span class="text-muted ">For Support</span>
+           <h5> <a href="tel:9002479442" class=" text-decoration-none text-dark">+91-9002479442</a></h5>
+          </div>
+          <div class="icon_box text-sm-center mt-3 px-3 d-flex gap-5">
+            <ul class="d-flex justify-content-end list-unstyled m-0 align-items-center gap-3 text-sm-center justify-content-sm-center">
+              <li> <a href="" class="rounded-circle p-2 bg-light"><i class="fa-solid fa-heart text-danger "></i></a></li>
+              <li> <a href="" class="rounded-circle p-2 bg-light"><i class="fa-solid fa-user text-secondary"></i></a></li>
+              <li class="d-lg-none"><a href="" class="rounded-circle p-2 text-dark" data-bs-toggle="offcanvas" data-bs-target="#offcanvasSearch"><i class="fa-solid fa-magnifying-glass"></i></a></li>
+             </ul>
+             <div class="cart text-end d-none d-lg-block dropdown ">
+              <button type = "button" class="d-flex flex-column border-0 bg-transparent gap-2 lh-1 justify-content-center" data-bs-toggle="offcanvas" data-bs-target="#offcanvasCart">
+                <span class=" dropdown-toggle">Your Cart</span>
+                <strong class="fs-5 px-4">₹250</strong>
+              </button>
+             </div>
+          </div>
+        </div>
+      </div>
+  <!-- <=================Nav Bar==============> -->
+  <nav class="navbar  navbar-expand-lg border-top">
+    <div class="container-fluid">
+   <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Offcanvas</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body align-items-center">
+          <div class="dropdowun_menu d-md-flex justify-content-md-center ">
+            <select name="cat" id="cat2" class="bg-transparent border-0 fs-5">
+              <option value="All Catagory ">Shop by deperment</option>
+              <option value="Grocery">Grocery</option>
+              <option value="Drinks">Drinks</option>
+              <option value="Bakery">Bakery</option>
+            </select>
+          </div>
+          <ul class="navbar-nav justify-content-center flex-grow-1 pe-5 gap-3 mx-3">
+            <li class="nav-item">
+              <a class="nav-link active " aria-current="page" href="#">Woman</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="">Man</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="">Kids</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="">Tools</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="">Brands</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Sale</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Blog</a>
+            </li>
+          </ul>
+          <div class="btn d-none d-lg-block">
+           <a href="" class="text-decoration-none text-black fs-5">
+            <img src="img/gift.svg" alt="" class="mb-2">
+            <span class="fw-semibold">Get Free Gifts</span>
+           </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+    </header>
+    <!-- <====================Header End======================> -->
+     <!-- <==================== Banner Slider  Start=================> -->
+      <section class="slider_area py-5 ">
+        <div class="container-fluid">
+           <div class="row ">
+            <div class="col-md-12 ">
+              <div class="banner_block">
+                <div class="banner_ad large bg-info bg-opacity-10 block_1 ">
+                  <div class="carousel">
+                    <div class="carousel-cell">
+                      <div class="row banner_content p-5">
+                        <div class="col-md-7 ">
+                          <div class="categories my-3 text-warning"><span class="fs-3">100% Natural</span></div>
+                          <h3 class="display-4">Fresh Smoothie and cool Juice</h3>
+                          <p> Healthy drink fot hot summer</p>
+                          <a href="#" class="btn btn-outline-dark btn-lg text-uppercase fs-6 rounded-1 px-4 py-3 mt-3">shop now</a>
+                          </div>
+                        <div class="col-md-5 pt-md-4 mt-md-4 pt-sm-0 mt-sm-0">
+                          <img src="img/product-thumb-1.png" alt="" class="img-fluid">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="carousel-cell">
+                      <div class="row align-items-center  p-5">
+                        <div class="col-md-7">
+                          <div class="categories my-3 text-warning"><span class="fs-3">100% Natural</span></div>
+                          <h3 class="display-4">Fresh Smoothie and cool Juice</h3>
+                          <p> Healthy drink fot hot summer</p>
+                          <a href="#" class="btn btn-outline-dark btn-lg text-uppercase fs-6 rounded-1 px-4 py-3 mt-3">shop now</a>
+                        </div>
+                        <div class="col-md-5">
+                          <img src="img/product-thumb-2.png" alt="" class="img-fluid">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="carousel-cell">
+                      <div class="row banner_content p-5 ">
+                        <div class="col-md-7">
+                          <div class="categories my-3 text-warning"><span class="fs-3">100% Natural</span></div>
+                          <h3 class="display-4">Fresh Smoothie and cool Juice</h3>
+                          <p> Healthy drink fot hot summer</p>
+                          <a href="#" class="btn btn-outline-dark btn-lg text-uppercase fs-6 rounded-1 px-4 py-3 mt-3">shop now</a>
+                        </div>
+                        <div class="col-md-5">
+                          <img src="img/product-thumb-1.png" alt="" class="img-fluid">
+                        </div>
+                      </div>
+                    </div>
+                   </div>
+                </div>
+                <div class="banner_ad large bg-success bg-opacity-10 block_2">
+                  <div class="row">
+                    <div class="col-md-7">
+                      <div class=" position-relative px-5 mx-auto  mt-5">
+                        <p class="ofpara">20% OFF</p>
+                        <div class="line"></div>
+                      </div>
+                      <div class="text_overlay d-flex flex-column justify-content-center mx-5 py-2">
+                        <h3 class="text-black  ">Fruits & Vegetables</h3>
+                        <a href="#" class="text-secondary text-decoration-none px-2">Shop Colection<i class="fa-solid fa-arrow-right px-1 pt-1 "></i></a>
+                      </div>
+                    </div>
+                    <div class="col-md-5">
+                      <img src="img/ad-image-1.png" alt="" class="img-fluid mt-5 pt-5 p-0">
+                    </div>
+                  </div>
+                 </div>
+                <div class="banner_ad large bg-danger bg-opacity-10 block_3">
+                  <div class="row">
+                    <div class="col-md-7">
+                      <div class=" position-relative px-5 mx-auto  mt-5">
+                        <p class="ofpara">15% OFF</p>
+                        <div class="line"></div>
+                      </div>
+                      <div class="text_overlay d-flex flex-column justify-content-center mx-5 py-2">
+                        <h3 class="text-black  ">Bakery Products</h3>
+                        <a href="#" class="text-secondary text-decoration-none px-1">Shop Colection<i class="fa-solid fa-arrow-right px-1 pt-1 "></i></a>
+                      </div>
+                    </div>
+                    <div class="col-md-5 ">
+                      <img src="img/ad-image-2.png" alt="" class="img-fluid mt-5 pt-5 p-0 mx-2">
+                    </div>
+                </div>
+              </div>
+            </div>
+           </div>
+        </div>
+      </section>
+      <section class="row_slider py-5">
+        <div class="container-fluid">
+        <div class="row ">
+          <div class="col-md-12">
+            <div class="d-flex justify-content-lg-between align-items-center text-sm-center flex-wrap  ">
+              <h3 class="text-secondary">Category To Choose</h3>
+              <div class=" me-3 d-flex gap-3">
+                <a href="#" class="text-secondary text-decoration-none fs-4">View Catagory<i class="fa-solid fa-arrow-right px-1"></i></a>
+                <button class="btn-link cat_perv p-2 bg-secondary bg-opacity-25 rounded border-0"><i class="fa-solid fa-arrow-left "></i></button>
+                <button class="btn-link cat_next p-2 border-0 bg-secondary rounded bg-opacity-25"><i class="fa-solid fa-arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row ">
+        <div class="col-md-12">
+          <div class="flick_item">
+            <div class="carousel">
+              <div class="carousel-cell">
+                <a href="#" class="catagory_item nav-link" title="catagory">
+                  <img src="img/icon-vegetables-broccoli.png" alt="" class="img-fluid">
+                  <h3 class="catagory_title">Fruits & Vegetables</h3>
+                </a>
+              </div>
+              <div class="carousel-cell">
+                <a href="#" class="catagory_item nav-link" title="catagory">
+                  <img src="img/icon-animal-products-drumsticks.png" alt="" class="img-fluid">
+                  <h3 class="catagory_title">dog & cat food</h3>
+                </a>
+              </div>
+              <div class="carousel-cell">
+                <a href="#" class="catagory_item nav-link" title="catagory">
+                  <img src="img/icon-bread-baguette.png" alt="" class="img-fluid">
+                  <h3 class="catagory_title">bread & bakery</h3>
+                </a>
+              </div>
+              <div class="carousel-cell ">
+                <a href="#" class="catagory_item nav-link" title="catagory">
+                  <img src="img/icon-bread-herb-flour.png" alt="" class="img-fluid">
+                  <h3 class="catagory_title">herbs & medicine</h3>
+                </a>
+              </div>
+              <div class="carousel-cell">
+                <a href="#" class="catagory_item nav-link" title="catagory">
+                  <img src="img/icon-soft-drinks-bottle.png" alt="" class="img-fluid">
+                  <h3 class="catagory_title">soft & energy drinks</h3>
+                </a>
+              </div>
+              <div class="carousel-cell">
+                <a href="#" class="catagory_item nav-link" title="catagory">
+                  <img src="img/thumb-biscuits.png " alt="" class="img-fluid w-25">
+                  <h3 class="catagory_title">Biscuits</h3>
+                </a>
+              </div>
+              <div class="carousel-cell">
+                <a href="#" class="catagory_item nav-link" title="catagory">
+                  <img src="img/icon-wine-glass-bottle.png" alt="" class="img-fluid">
+                  <h3 class="catagory_title">drinks & bear</h3>
+                </a>
+              </div>
+              <div class="carousel-cell">
+                <a href="#" class="catagory_item nav-link" title="catagory">
+                  <img src="img/baby-food_3300613.png" alt="" class="img-fluid w-25">
+                  <h3 class="catagory_title">Baby Food</h3>
+                </a>
+              </div>
+              <div class="carousel-cell">
+                <a href="#" class="catagory_item nav-link" title="catagory">
+                  <img src="img/diet_5935678.png" alt="" class="img-fluid w-25">
+                  <h3 class="catagory_title">Fresh Diet Food</h3>
+                </a>
+              </div>
+              <div class="carousel-cell">
+                <a href="#" class="catagory_item nav-link" title="catagory">
+                  <img src="img/water-bottle_984318.png" alt="" class="img-fluid w-25">
+                  <h3 class="catagory_title">Fresh Water</h3>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </section>
+      <!-- <==============Slider Catagory end=============> -->
+       <!-- <================Slider Brand Start================> -->
+        <section class="brand_item py-5 overflow-hidden">
+          <div class="container-fluid">
+          <div class="row align-items-center">
+            <div class="col-md-12">
+              <div class="d-flex justify-content-lg-between align-items-center text-sm-center flex-wrap justify-content-sm-center ">
+                <h3 class="text-secondary">Newly Arrived Brands</h3>
+                <div class=" me-3 d-flex gap-3">
+                  <a href="#" class="text-secondary text-decoration-none fs-4">View Catagory<i class="fa-solid fa-arrow-right px-1"></i></a>
+                  <button class="btn-link brand_perv p-2 bg-secondary bg-opacity-25 rounded border-0"><i class="fa-solid fa-arrow-left "></i></button>
+                  <button class="btn-link brand_next p-2 border-0 bg-secondary rounded bg-opacity-25"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-12">
+            <div class="brand_flick">
+              <div class="carousel">
+                <div class="carousel-cell">
+                  <div class="brand_item">
+                  <div class="row align-items-center">
+                    <div class="col-md-4">
+                     <img src="img/product-thumb-11.jpg" alt="" class="img-fluid rounded">
+                    </div>
+                    <div class="col-md-8">
+                    <p class="text-muted text-capitalize">Amber jar</p>
+                    <h3 class="text-capitalize text-dark opacity-75">Honey best product for helth</h3>
+                    </div>
+                  </div>
+                  </div>
+                </div>
+                <div class="carousel-cell">
+                  <div class="brand_item">
+                  <div class="row align-items-center">
+                    <div class="col-md-4">
+                     <img src="img/product-thumb-12.jpg" alt="" class="img-fluid rounded">
+                    </div>
+                    <div class="col-md-8">
+                    <p class="text-muted text-capitalize">Amber jar</p>
+                    <h3 class="text-capitalize text-dark opacity-75">Honey best product for helth</h3>
+                    </div>
+                  </div>
+                  </div>
+                </div>
+                <div class="carousel-cell">
+                  <div class="brand_item">
+                  <div class="row align-items-center">
+                    <div class="col-md-4">
+                     <img src="img/product-thumb-13.jpg" alt="" class="img-fluid rounded">
+                    </div>
+                    <div class="col-md-8">
+                    <p class="text-muted text-capitalize">Amber jar</p>
+                    <h3 class="text-capitalize text-dark opacity-75">Honey best product for helth</h3>
+                    </div>
+                  </div>
+                  </div>
+                </div>
+              </div>
+             </div>
+          </div>
+        </div>
+      </div>
+        </section>
+       <!-- <================Slider Brand End================> -->
+         <!-- <================product item start================> -->
+         <section class=" py-5 ">
+          <div class="container-fluid">
+          <div class="row align-items-center">
+            <div class="col-md-12">
+             <div class="tabs_product">
+              <div class="d-flex justify-content-lg-between   align-items-center text-md-center flex-wrap justify-content-center border-bottom ">
+                <h3 class="text-secondary">trending products</h3>
+                <nav>
+                 <div class="nav nav-tabs gap-4 " id="nav_tab" role="tablist">
+                   <a href="#" class="nav-link text-capitalize fs-5 active" id="nav_tab_all" data-bs-toggle="tab" data-bs-target="#nav_all">All</a>
+                   <a href="#" class="nav-link text-capitalize fs-5" id="nav_tab_fruits" data-bs-toggle="tab" data-bs-target="#nav_furits">Fruits & Vejetables</a>
+                   <a href="#" class="nav-link text-capitalize fs-5" id="nav_tab_drinks" data-bs-toggle="tab" data-bs-target="#nav_drink">Drinks</a>
+                  </div>
+                 </div>
+             </nav>
+             <div class="tab-content mt-5" id="nav_tabcontent">
+              <div class="tab-pane fade show active" id="nav_all" role="tabpanel" aria-labelledby="nav_tab_all">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 row-cols-xl-5">
+                  <div class="col">
+                  <div class="product_item">
+                       <div class="top_flex">
+                       <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                       <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                     </div>
+                      <img src="img/thumb-bananas.png" alt="" class="img-fluid p-0">
+                      <div class="product_price d-flex justify-content-between mt-3">
+                        <div>
+                          <p class="fs-5 mb-2">Fresh banana</p>
+                           <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                        </div>
+                      <span value="" class="fs-5">₹60</span>
+                      </div>
+                      <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                 <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                 <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                 <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                  </div>
+                  <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                   </div>
+                  </div>
+                  <div class="col">
+                    <div class="product_item">
+                         <div class="top_flex">
+                         <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                         <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                       </div>
+                        <img src="img/banana.jpg" alt="" class="img-fluid p-0">
+                        <div class="product_price d-flex justify-content-between mt-3">
+                          <div>
+                            <p class="fs-5 mb-2">Fresh banana</p>
+                             <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                          </div>
+                        <span value="" class="fs-5">₹60</span>
+                        </div>
+                        <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                   <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                   <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                   <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                    <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                     </div>
+                    </div>
+                    <div class="col">
+                      <div class="product_item">
+                           <div class="top_flex">
+                           <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                           <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                         </div>
+                          <img src="img/thumb-avocado.png" alt="" class="img-fluid p-0">
+                          <div class="product_price d-flex justify-content-between mt-3">
+                            <div>
+                              <p class="fs-5 mb-2">Fresh avocado</p>
+                               <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                            </div>
+                          <span value="" class="fs-5">₹60</span>
+                          </div>
+                          <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                     <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                     <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                     <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                      </div>
+                      <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                       </div>
+                      </div>
+                      <div class="col">
+                        <div class="product_item">
+                             <div class="top_flex">
+                             <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                             <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                           </div>
+                            <img src="img/thumb-biscuits.png" alt="" class="img-fluid p-0">
+                            <div class="product_price d-flex justify-content-between mt-3">
+                              <div>
+                                <p class="fs-5 mb-2">biscuits</p>
+                                 <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                              </div>
+                            <span value="" class="fs-5">₹60</span>
+                            </div>
+                            <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                       <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                       <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                       <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                         </div>
+                        </div>
+                        <div class="col">
+                          <div class="product_item">
+                               <div class="top_flex">
+                               <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                               <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                             </div>
+                              <img src="img/thumb-cucumber.png" alt="" class="img-fluid p-0">
+                              <div class="product_price d-flex justify-content-between mt-3">
+                                <div>
+                                  <p class="fs-5 mb-2">Fresh cucumber</p>
+                                   <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                                </div>
+                              <span value="" class="fs-5">₹60</span>
+                              </div>
+                              <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                         <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                         <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                         <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                          </div>
+                          <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                           </div>
+                          </div>
+                          <div class="col">
+                            <div class="product_item">
+                                 <div class="top_flex">
+                                 <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                                 <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                               </div>
+                                <img src="img/thumb-junk.jpg" alt="" class="img-fluid p-0">
+                                <div class="product_price d-flex justify-content-between mt-3">
+                                  <div>
+                                    <p class="fs-5 mb-2">Fresh junk</p>
+                                     <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                                  </div>
+                                <span value="" class="fs-5">₹60</span>
+                                </div>
+                                <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                           <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                           <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                           <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                            <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                             </div>
+                            </div>
+                            <div class="col">
+                              <div class="product_item">
+                                   <div class="top_flex">
+                                   <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                                   <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                                 </div>
+                                  <img src="img/thumb-honey.jpg" alt="" class="img-fluid p-0">
+                                  <div class="product_price d-flex justify-content-between mt-3">
+                                    <div>
+                                      <p class="fs-5 mb-2">Fresh honey</p>
+                                       <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                                    </div>
+                                  <span value="" class="fs-5">₹60</span>
+                                  </div>
+                                  <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                             <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                             <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                             <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                              </div>
+                              <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                               </div>
+                              </div>
+                              <div class="col">
+                                <div class="product_item">
+                                     <div class="top_flex">
+                                     <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                                     <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                                   </div>
+                                    <img src="img/thumb-herb.jpg" alt="" class="img-fluid p-0">
+                                    <div class="product_price d-flex justify-content-between mt-3">
+                                      <div>
+                                        <p class="fs-5 mb-2">Fresh herb</p>
+                                         <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                                      </div>
+                                    <span value="" class="fs-5">₹60</span>
+                                    </div>
+                                    <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                               <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                               <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                               <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                                </div>
+                                <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                                 </div>
+                                </div>
+                                <div class="col">
+                                  <div class="product_item">
+                                       <div class="top_flex">
+                                       <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                                       <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                                     </div>
+                                      <img src="img/thumb-orange-juice.png" alt="" class="img-fluid p-0">
+                                      <div class="product_price d-flex justify-content-between mt-3">
+                                        <div>
+                                          <p class="fs-5 mb-2">Orange-juice</p>
+                                           <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                                        </div>
+                                      <span value="" class="fs-5">₹60</span>
+                                      </div>
+                                      <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                                 <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                                 <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                                 <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                                  </div>
+                                  <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                                   </div>
+                                  </div>
+                                  <div class="col">
+                                    <div class="product_item">
+                                         <div class="top_flex">
+                                         <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                                         <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                                       </div>
+                                        <img src="img/thumb-milk.png" alt="" class="img-fluid p-0">
+                                        <div class="product_price d-flex justify-content-between mt-3">
+                                          <div>
+                                            <p class="fs-5 mb-2">Peur milk</p>
+                                             <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                                          </div>
+                                        <span value="" class="fs-5">₹60</span>
+                                        </div>
+                                        <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                                   <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                                   <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                                   <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                                    </div>
+                                    <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                                     </div>
+                            </div>
+                </div>
+              </div>
+              <div class="tab-pane fade" id="nav_furits" role="tabpanel" aria-labelledby="nav_tab_fruits">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 row-cols-xl-5">
+                  <div class="col">
+                  <div class="product_item">
+                       <div class="top_flex">
+                       <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                       <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                     </div>
+                      <img src="img/banana.jpg" alt="" class="img-fluid p-0">
+                      <div class="product_price d-flex justify-content-between mt-3">
+                        <div>
+                          <p class="fs-5 mb-2">Fresh banana</p>
+                           <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                        </div>
+                      <span value="" class="fs-5">₹60</span>
+                      </div>
+                      <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                 <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                 <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                 <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                  </div>
+                  <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                   </div>
+                  </div>
+                  <div class="col">
+                    <div class="product_item">
+                         <div class="top_flex">
+                         <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                         <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                       </div>
+                        <img src="img/thumb-avocado.png" alt="" class="img-fluid p-0">
+                        <div class="product_price d-flex justify-content-between mt-3">
+                          <div>
+                            <p class="fs-5 mb-2">Fresh avocado</p>
+                             <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                          </div>
+                        <span value="" class="fs-5">₹60</span>
+                        </div>
+                        <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                   <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                   <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                   <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                    <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                     </div>
+                    </div>
+                    <div class="col">
+                      <div class="product_item">
+                           <div class="top_flex">
+                           <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                           <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                         </div>
+                          <img src="img/thumb-cucumber.png" alt="" class="img-fluid p-0">
+                          <div class="product_price d-flex justify-content-between mt-3">
+                            <div>
+                              <p class="fs-5 mb-2">Fresh cucumber</p>
+                               <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                            </div>
+                          <span value="" class="fs-5">₹60</span>
+                          </div>
+                          <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                     <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                     <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                     <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                      </div>
+                      <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                       </div>
+                      </div>
+                      <div class="col">
+                        <div class="product_item">
+                             <div class="top_flex">
+                             <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                             <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                           </div>
+                            <img src="img/thumb-herb.jpg" alt="" class="img-fluid p-0">
+                            <div class="product_price d-flex justify-content-between mt-3">
+                              <div>
+                                <p class="fs-5 mb-2">Fresh herb</p>
+                                 <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                              </div>
+                            <span value="" class="fs-5">₹60</span>
+                            </div>
+                            <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                       <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                       <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                       <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                         </div>
+                        </div>
+                        <div class="col">
+                          <div class="product_item">
+                               <div class="top_flex">
+                               <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                               <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                             </div>
+                              <img src="img/thumb-raspberries.png" alt="" class="img-fluid p-0">
+                              <div class="product_price d-flex justify-content-between mt-3">
+                                <div>
+                                  <p class="fs-5 mb-2">Fresh raspberries</p>
+                                   <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                                </div>
+                              <span value="" class="fs-5">₹60</span>
+                              </div>
+                              <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                         <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                         <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                         <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                          </div>
+                          <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                           </div>
+                          </div>
+                          <div class="col">
+                            <div class="product_item">
+                                 <div class="top_flex">
+                                 <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                                 <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                               </div>
+                                <img src="img/thumb-herb.jpg" alt="" class="img-fluid p-0">
+                                <div class="product_price d-flex justify-content-between mt-3">
+                                  <div>
+                                    <p class="fs-5 mb-2">Fresh herb</p>
+                                     <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                                  </div>
+                                <span value="" class="fs-5">₹60</span>
+                                </div>
+                                <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                           <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                           <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                           <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                            <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                             </div>
+                            </div>
+                            <div class="col">
+                              <div class="product_item">
+                                   <div class="top_flex">
+                                   <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                                   <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                                 </div>
+                                  <img src="img/banana.jpg" alt="" class="img-fluid p-0">
+                                  <div class="product_price d-flex justify-content-between mt-3">
+                                    <div>
+                                      <p class="fs-5 mb-2">Fresh banana</p>
+                                       <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                                    </div>
+                                  <span value="" class="fs-5">₹60</span>
+                                  </div>
+                                  <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                             <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                             <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                             <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                              </div>
+                              <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                               </div>
+                              </div>
+                              <div class="col">
+                                <div class="product_item">
+                                     <div class="top_flex">
+                                     <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                                     <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                                   </div>
+                                    <img src="img/banana.jpg" alt="" class="img-fluid p-0">
+                                    <div class="product_price d-flex justify-content-between mt-3">
+                                      <div>
+                                        <p class="fs-5 mb-2">Fresh banana</p>
+                                         <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                                      </div>
+                                    <span value="" class="fs-5">₹60</span>
+                                    </div>
+                                    <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                               <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                               <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                               <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                                </div>
+                                <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                                 </div>
+                                </div>
+                                <div class="col">
+                                  <div class="product_item">
+                                       <div class="top_flex">
+                                       <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                                       <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                                     </div>
+                                      <img src="img/banana.jpg" alt="" class="img-fluid p-0">
+                                      <div class="product_price d-flex justify-content-between mt-3">
+                                        <div>
+                                          <p class="fs-5 mb-2">Fresh banana</p>
+                                           <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                                        </div>
+                                      <span value="" class="fs-5">₹60</span>
+                                      </div>
+                                      <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                                 <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                                 <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                                 <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                                  </div>
+                                  <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                                   </div>
+                                  </div>
+                </div>
+              </div>
+              <div class="tab-pane fade" id="nav_drink" role="tabpanel" aria-labelledby="nav_tab_drinks">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 row-cols-xl-5">
+                  <div class="col">
+                  <div class="product_item">
+                       <div class="top_flex">
+                       <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                       <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                     </div>
+                      <img src="img/thumb-milk.png" alt="" class="img-fluid p-0">
+                      <div class="product_price d-flex justify-content-between mt-3">
+                        <div>
+                          <p class="fs-5 mb-2">Fresh banana</p>
+                           <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                        </div>
+                      <span value="" class="fs-5">₹60</span>
+                      </div>
+                      <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                 <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                 <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                 <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                  </div>
+                  <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                   </div>
+                  </div>
+                  <div class="col">
+                    <div class="product_item">
+                         <div class="top_flex">
+                         <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                         <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                       </div>
+                        <img src="img/thumb-orange-juice.png" alt="" class="img-fluid p-0">
+                        <div class="product_price d-flex justify-content-between mt-3">
+                          <div>
+                            <p class="fs-5 mb-2">Fresh banana</p>
+                             <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                          </div>
+                        <span value="" class="fs-5">₹60</span>
+                        </div>
+                        <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                   <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                   <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                   <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                    <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                     </div>
+                    </div>
+                    <div class="col">
+                      <div class="product_item">
+                           <div class="top_flex">
+                           <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                           <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                         </div>
+                          <img src="img/thumb-tomatoketchup.png" alt="" class="img-fluid p-0">
+                          <div class="product_price d-flex justify-content-between mt-3">
+                            <div>
+                              <p class="fs-5 mb-2">Fresh banana</p>
+                               <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                            </div>
+                          <span value="" class="fs-5">₹60</span>
+                          </div>
+                          <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                     <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                     <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                     <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                      </div>
+                      <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                       </div>
+                      </div>
+                      <div class="col">
+                        <div class="product_item">
+                             <div class="top_flex">
+                             <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                             <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                           </div>
+                            <img src="img/thumb-milk.png" alt="" class="img-fluid p-0">
+                            <div class="product_price d-flex justify-content-between mt-3">
+                              <div>
+                                <p class="fs-5 mb-2">Fresh banana</p>
+                                 <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                              </div>
+                            <span value="" class="fs-5">₹60</span>
+                            </div>
+                            <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                       <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                       <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                       <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                        <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                         </div>
+                        </div>
+                        <div class="col">
+                          <div class="product_item">
+                               <div class="top_flex">
+                               <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                               <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                             </div>
+                              <img src="img/thumb-milk.png" alt="" class="img-fluid p-0">
+                              <div class="product_price d-flex justify-content-between mt-3">
+                                <div>
+                                  <p class="fs-5 mb-2">Fresh banana</p>
+                                   <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                                </div>
+                              <span value="" class="fs-5">₹60</span>
+                              </div>
+                              <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                         <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                         <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                         <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                          </div>
+                          <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                           </div>
+                          </div>
+                          <div class="col">
+                            <div class="product_item">
+                                 <div class="top_flex">
+                                 <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                                 <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                               </div>
+                                <img src="img/thumb-milk.png" alt="" class="img-fluid p-0">
+                                <div class="product_price d-flex justify-content-between mt-3">
+                                  <div>
+                                    <p class="fs-5 mb-2">Fresh banana</p>
+                                     <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                                  </div>
+                                <span value="" class="fs-5">₹60</span>
+                                </div>
+                                <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                           <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                           <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                           <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                            <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                             </div>
+                            </div>
+                            <div class="col">
+                              <div class="product_item">
+                                   <div class="top_flex">
+                                   <span class="bg-success rounded-pill text-white p-1">-20%</span>
+                                   <span class="heart_icon"><i class="fa-solid fa-heart fs-5"></i></span>
+                                 </div>
+                                  <img src="img/thumb-milk.png" alt="" class="img-fluid p-0">
+                                  <div class="product_price d-flex justify-content-between mt-3">
+                                    <div>
+                                      <p class="fs-5 mb-2">Fresh banana</p>
+                                       <span class="text-center text-secondary">1 Dozen <i class="fa-solid fa-star text-warning"></i> 4.5</span>
+                                    </div>
+                                  <span value="" class="fs-5">₹60</span>
+                                  </div>
+                                  <div class="btn_box d-flex justify-content-between p-2 text-center align-items-center mt-2 ">
+                             <button type="button" class="btn btn-danger btn_num  m-0 fs-6" data-type="minus" title="minus"><i class="fa-solid fa-minus"></i></button>
+                             <input type="button" class="form-control input_num border-0 m-0 p-0 fs-5" value="1">
+                             <button type="button" class="btn btn-success btn_num  m-0 fs-6" data-type="plus" title="plus"><i class="fa-solid fa-plus"></i></button>
+                              </div>
+                              <a href="#" class="nav-link fw-bold text-secondary text-capitalize text-end mt-3 cart_txt">add to Cart <i class="fa-solid fa-cart-shopping px-2"></i></a>
+                               </div>
+                              </div>
+                </div>
+              </div>
+             </div>
+            </div>
+            </div>
+          </div>
+        </div>
+        </section>
+      <!-- <================product item end================> -->
+          <!-- <============Banner ADV Start=================> -->
+           <section class="py-5 banner_sale">
+            <div class="row">
+              <div class="col-md-6">
+                <div class="banner_content bg-info bg-opacity-10 position-relative p-4 rounded">
+                  <div class="row align-items-center justify-content-sm-center">
+                    <div class="col-md-7 position-relative">
+                        <h3 class="text-warning text-capitalize bn_heading fs-1">Upto 20% Off</h3>
+                        <div class="border w-25 border-secondary mt-3 opacity-100"></div>
+                        <h4 class="text-black display-6 mt-1">Luxa Dark Chocolate</h4>
+                      <small class="mx-1">Very tasty vanilla flavour</small>
+                     <div class="mt-3"><button class="btn btn-lg btn-dark text-white">Shop Now</button></div> 
+                    </div>
+                    <div class="col-md-5 p-0">
+                      <img src="img/ad-image-3.png" alt="" class="img-fluid">
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="banner_content bg-danger bg-opacity-10 position-relative p-4 rounded">
+                  <div class="row align-items-center justify-content-sm-center">
+                    <div class="col-md-7 position-relative">
+                        <h3 class="text-warning text-capitalize bn_heading fs-1">Upto 25% Off</h3>
+                       <div class="border w-25 border-secondary mt-3 opacity-100"></div>
+                        <h4 class="text-black display-6 mt-3 pt-3">Creamy Muffins</h4>
+                      <small class="mx-1">Very tasty vanilla flavour</small>
+                     <div class="mt-3"><button class="btn btn-lg btn-dark text-white">Shop Now</button></div> 
+                    </div>
+                    <div class="col-md-5 p-0">
+                      <img src="img/ad-image-4.png" alt="" class="img-fluid">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+           </section>
+          <!-- <============Banner ADV end=================> -->
+            <!-- <============Subcription Section Start=================> -->
+             <section class="py-5">
+              <div class="bg-success bg-opacity-10 p-4 rounded-5">
+                <div class="row">
+                  <div class="col-md-6 p-5">
+                    <h3 class=" mt-2 text-capitalize display-5">Get <span class="text-warning">25% Discount</span> your first purchase</h3>
+                    <p class="fs-4 text-muted">It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
+                  </div>
+                  <div class="col-md-6 p-5">
+                    <form action="">
+                      <div class="mb-3">
+                        <label for="name" id="u_name" class="fs-5 ms-1 text-muted form-label">Name</label>
+                        <input type="text" class="form-control-lg rounded-0 form-control rounded-3" placeholder="Enter Your Name" id="u_name">
+                      </div>
+                      <div class="mb-3">
+                        <label for="name" id="email" class="fs-5 ms-1 text-muted form-label">Email</label>
+                        <input type="email" class="form-control-lg rounded-0 form-control rounded-3" placeholder="Enter Your Email" id="email">
+                      </div>
+                      <div class="mb-3 ms-2">
+                        <input type="checkbox" class="form-check-input" value="Subscribe">
+                      <label for="sub" id="u_name" class=" text-muted form-label ms-1">Subscribe to our newsletter
+                          </label>
+                         </div>
+                         <div class="mb-3">
+                         <input type="submit" class="btn btn-dark btn-lg w-100">
+                        </div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+             </section>
+              <!-- <============Subcription Section end=================> -->
+               <!-- <=================App Dowload Area==============> -->
+                <section class="container-fluid py-5 app_area mt-5">
+                 <div class="bg-danger bg-opacity-10 rounded-5 position-relative py-5">
+                  <div class="container">
+                    <div class="row justify-content-center align-items-center">
+                      <div class="col-md-4 position-relative">
+                        <img src="img/phone.png" alt="" class="img-fluid phone_img">
+                      </div>
+                      <div class="col-md-8">
+                        <h3 class="text-center text-capitalize mb-3">Shop Faster With Our FoodBazaar Mobile App</h3>
+                        <p class="text-center text-muted mb-3">The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy.</p>
+                        <div class="d-flex justify-content-center align-items-center gap-3 mt-3">
+                          <a href="#"><img src="img/app-store.jpg" alt="" class="img-fluid"></a> 
+                          <a href="#"><img src="img/google-play.jpg" alt="" class="img-fluid"></a> 
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  </div>
+                </section>
+                <!-- <=================App Dowload Area end==============> -->
+                 <!-- <===Tag Cloud Section=======> -->
+                  <section  class="tag_cloud py-5 mt-3">
+                    <div class="row justify-content-center align-items-center ms-3">
+                      <div class="col-md-12 d-flex gap-3 align-items-center flex-wrap">
+                        <a href="#" class="btn btn-warning p-2 text-capitalize">Cadbury dark Chocolate</a>
+                        <a href="#" class="btn btn-warning p-2 text-capitalize">Amule moti</a>
+                        <a href="#" class="btn btn-warning p-2 text-capitalize">Amul icecream choco</a>
+                        <a href="#" class="btn btn-warning p-2 text-capitalize">Parle-G Biscuits</a>
+                        <a href="#" class="btn btn-warning p-2 text-capitalize">Tata Premium Tea</a>
+                        <a href="#" class="btn btn-warning p-2 text-capitalize">Tata solt green</a>
+                        <a href="#" class="btn btn-warning p-2 text-capitalize">Dr.Oat Milets</a>
+                        <a href="#" class="btn btn-warning p-2 text-capitalize">Nestle Maggie</a>
+                        <a href="#" class="btn btn-warning p-2 text-capitalize">Panner Masala</a>
+                        <a href="#" class="btn btn-warning p-2 text-capitalize">Papar Boat Juice</a>
+                        <a href="#" class="btn btn-warning p-2 text-capitalize">Appy Fize</a>
+                        <a href="#" class="btn btn-warning p-2 text-capitalize">Britania Rusk</a>
+                        <a href="#" class="btn btn-warning p-2 text-capitalize">Patanzali Tea Masala</a>
+                        <a href="#" class="btn btn-dark p-2 text-capitalize">Shop Now</a>
+                      </div>
+                      </div>
+                  </section>
+                   <!-- <===Tag Cloud End=======> -->
+                 <!-- <=============Section Promises===========> -->
+                  <section class="py-5">
+                    <div class="row row-cols-1 row-cols-sm-3 row-cols-lg-5 justify-content-center align-items-center">
+                      <div class="col">
+                        <div class="card border-0 text-center">
+                          <i class="fa-solid fa-van-shuttle fs-4 text-info"></i>
+                          <div class="card-body">
+                            <h5 class="card-title">Free Delievery</h5>
+                            <p class="card-text text-muted">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col">
+                        <div class="card border-0 text-center">
+                          <i class="fa-solid fa-shield fs-4 text-success opacity-75"></i>
+                          <div class="card-body">
+                            <h5 class="card-title">100% Secure Payment</h5>
+                            <p class="card-text text-muted">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col">
+                        <div class="card border-0 text-center">
+                          <i class="fa-solid fa-gem fs-3 text-success"></i>
+                          <div class="card-body">
+                            <h5 class="card-title">Quality Guarantee</h5>
+                            <p class="card-text text-muted">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col">
+                        <div class="card border-0 text-center">
+                          <i class="fa-solid fa-piggy-bank fs-4 text-danger opacity-75"></i>
+                          <div class="card-body">
+                            <h5 class="card-title">Guaranted Savings</h5>
+                            <p class="card-text text-muted">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col">
+                        <div class="card border-0 text-center">
+                          <i class="fa-solid fa-gift fs-4 text-warning"></i>
+                          <div class="card-body">
+                            <h5 class="card-title">Daily Offers</h5>
+                            <p class="card-text text-muted">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </section>
+    <!-- <=============Section Promises end===========> -->
+     <!-- <=============Footer Section==========================> -->
+      <footer class="py-5 ">
+        <div class="row justify-content-lg-between align-items-center">
+          <div class="col-lg-3 col-md-6 col-sm-6 ">
+            <div class=" ms-4 my-5">
+              <img src="img/logo.png" alt="" class="img-fluid ">
+              <ul class="d-flex gap-2 list-unstyled my-5">
+                <li><a href="#" class="btn btn-outline-warning text-muted" title="Facebook"><i class="fa-brands fa-facebook"></i></a></li>
+                <li><a href="#" class="btn btn-outline-warning text-muted" title="Facebook"><i class="fa-brands fa-instagram"></i></a></li>
+                <li><a href="#" class="btn btn-outline-warning text-muted" title="Facebook"><i class="fa-brands fa-youtube"></i></a></li>
+                <li><a href="#" class="btn btn-outline-warning text-muted" title="Facebook"><i class="fa-brands fa-google"></i></a></li>
+                <li><a href="#" class="btn btn-outline-warning text-muted" title="Facebook"><i class="fa-brands fa-amazon"></i></a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-2 col-sm-6">
+            <div class=" ms-4 my-5">
+              <h3 class="fs-3 fw-bold">Ultra</h3>
+              <ul class="d-flex gap-2 list-unstyled  flex-column footer_list">
+                <li><a href="#" class=" text-muted text-decoration-none fs-4">About</a></li>
+                <li><a href="#" class=" text-muted text-decoration-none fs-4">Career</a></li>
+                <li><a href="#" class=" text-muted text-decoration-none fs-4">Public</a></li>
+                <li><a href="#" class=" text-muted text-decoration-none fs-4">Affiliate</a></li>
+                <li><a href="#" class=" text-muted text-decoration-none fs-4">Resources</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-2 col-sm-6 ">
+            <div class=" ms-4 my-5">
+              <h3 class="fs-3 fw-bold">Ultra</h3>
+              <ul class="d-flex gap-2 list-unstyled  flex-column footer_list">
+                <li><a href="#" class=" text-muted text-decoration-none fs-4">About</a></li>
+                <li><a href="#" class=" text-muted text-decoration-none fs-4">Career</a></li>
+                <li><a href="#" class=" text-muted text-decoration-none fs-4">Public</a></li>
+                <li><a href="#" class=" text-muted text-decoration-none fs-4">Affiliate</a></li>
+                <li><a href="#" class=" text-muted text-decoration-none fs-4">Resources</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-6 me-4">
+            <div class=" ms-4 my-5">
+              <h3 class="fs-3 fw-semibold">Subscribe Us</h3>
+              <p class="text-muted">Subscribe to our newsletter to get updates and grand offers</p>
+              <form action="">
+                <div class="input-group mb-3">
+                  <input type="email" class="form-control" placeholder="Enter your Email" aria-label="Recipient's username" aria-describedby="basic-addon2">
+                  <span class="input-group-text bg-warning fw-bold btn " id="basic-addon2 ">Subscribe</span>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <section class="container-fluid">
+       <div class="row justify-content-between">
+          <div class="col-md-6  ">
+         <p class="ms-2 ">&copy; 2024-2025 Food-Bazzar. All rights reserved</p>
+          </div>
+          <div class="col-md-6">
+         <p class="text-lg-end">Designed & Developed by Arnab Paladhi</p>
+          </div>
+        </div>
+      </section>
+    <!-- <!-  JS LIB -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+      crossorigin="anonymous"
+    ></script>
+    <!-- <==============================================> -->
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <!-- <==============================================> -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/flickity/3.0.0/flickity.pkgd.min.js"
+      integrity="sha512-achKCfKcYJg0u0J7UDJZbtrffUwtTLQMFSn28bDJ1Xl9DWkl/6VDT3LMfVTo09V51hmnjrrOTbtg4rEgg0QArA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+   <!-- <==============================================> -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/noframework.waypoints.min.js"
+      integrity="sha512-fHXRw0CXruAoINU11+hgqYvY/PcsOWzmj0QmcSOtjlJcqITbPyypc8cYpidjPurWpCnlB8VKfRwx6PIpASCUkQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <!-- <==============================================> -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"
+      integrity="sha512-0QbL0ph8Tc8g5bLhfVzSqxe9GERORsKhIn1IrpxDAgUsbBGz/V7iSav2zzW325XGd1OMLdL4UiqRJj702IeqnQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <!-- <================Local Js=========================> -->
+     <script src="js/script.js"></script>
+     <script>
+    
+     </script>
+  </body>
+</html>

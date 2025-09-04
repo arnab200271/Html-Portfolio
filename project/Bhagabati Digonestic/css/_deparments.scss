@@ -1,0 +1,119 @@
+.deparments_item{
+  position: relative;
+}
+.heading_bg_holder {
+  background-image: url(../img/bg-departments.png);
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: contain;
+  margin: 50px auto;
+  width: 100%;
+  height: 60px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.heading_bg_holder .heading_txt{
+  color: $primari;
+  font-weight: bold;
+  text-transform: uppercase;
+  line-height: 1.2em;
+  
+}
+.deparments_item .inner_img_text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.deparments_item .inner_img_text .para {
+  color: $light_gray;
+  margin-top: 18px;
+  font-weight: 500;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+}
+.inner_img_text .para:hover {
+  color: $second_color;
+}
+
+.bg-color {
+  height: auto;
+  width: 100%;
+  background-color: $second_color;
+  position: relative;
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  margin: 40px 0 0 0;
+  padding: 8px 0 20px 0;
+}
+.bg_img_holder {
+  background-image: url(../img/bg-eye-care.png);
+  background-position: center;
+  background-size: contain;
+  width: 100%;
+  min-height: 100%;
+  overflow: hidden;
+}
+.eye_bg_item .inner_text_eye {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  justify-content: center;
+  align-items: flex-start;
+}
+.inner_text_eye .eye_heading {
+  color: $White;
+  line-height: 1.2em;
+  font-family: "Poppins", sans-serif;
+  font-weight: bold;
+  max-width: 551px;
+  font-size: 33px;
+}
+.inner_text_eye .para {
+  max-width: 486px;
+  line-height: 1.2em;
+  color: $White;
+  font-size: 16px;
+  font-weight: 400;
+}
+.inner_text_eye .eye_btn {
+  display: inline-block;
+  width: 220px;
+  padding: 15px;
+  border-radius: 50px;
+  height: 54px;
+  background-color: $White;
+  border: none;
+  outline: none;
+}
+.inner_text_eye .eye_btn:hover {
+  background-color: $light_gray;
+  transition: 0.5s;
+}
+.eye_btn .btn_text {
+  font-size: 16px;
+  color: $gray_color;
+  font-weight: 500;
+  font-family: "Poppins", sans-serif;
+  letter-spacing: 1.4px;
+}
+// <===========End===============>
+// <============Responcive area===============>
+@media screen and (max-width: 991px){
+ .inner_text_eye .eye_heading{
+  font-size: 27px;
+ }
+}
+@media screen and (max-width: 991px){
+  .inner_text_eye{
+    text-align: center;
+  }
+  .inner_text_eye .eye_btn{
+    margin: auto;
+  }
+}

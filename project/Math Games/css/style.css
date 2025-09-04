@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: aliceblue;
+}
+#math_container {
+  width: 560px;
+  height: 497px;
+  background-color: #8ed0ee;
+  padding: 44px;
+  position: relative;
+  box-shadow: 0px 4px 0px 0px #009de4;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#score {
+  position: absolute;
+  font-size: 20px;
+  color: rgb(7, 7, 7);
+  background-color: rgb(244, 244, 107);
+  right: 10px;
+  top: 5px;
+  padding: 8px;
+  border-radius: 2px;
+  box-shadow: 0px 4px 0px 0px #9da853;
+}
+#correct {
+  position: absolute;
+  left: 255px;
+  margin: auto;
+  background-color: #42e252;
+  font-size: 20px;
+  padding: 10px;
+  top: 5px;
+  display: none;
+}
+#wrong {
+  position: absolute;
+  left: 255px;
+  margin: auto;
+  background-color: #de401e;
+  font-size: 20px;
+  padding: 10px;
+  top: 5px;
+  display: none;
+}
+#question {
+  width: 450px;
+  height: 150px;
+  background-color: #9da0ea;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  box-shadow: 0px 4px 0px 0px #535aa8;
+  font-size: 100px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+#instruction {
+  width: 450px;
+  height: 50px;
+  background-color: #9da0ea;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+  box-shadow: 0px 4px 0px 0px #535aa8;
+  font-size: 20px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+.choice {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: auto;
+  position: relative;
+  max-width: 100%;
+}
+.box {
+  background-color: #fff;
+  border: 1px solid #8ed0ee;
+  border-radius: 3px;
+  height: 100px;
+  width: 105px;
+  margin-top: 15px;
+  box-shadow: 0px 4px 0px 0px rgb(124, 124, 124);
+  border-radius: 5px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.box:hover {
+  background-color: #9da0ea;
+  cursor: pointer;
+  transition: all 0.1s;
+  color: #000;
+}
+#startreset {
+  width: 100px;
+  display: inline-block;
+  padding: 10px;
+  background-color: #ffffffb1;
+  color: #1e1e1e;
+  text-align: center;
+  margin: 0 auto;
+  position: relative;
+  cursor: pointer;
+  top: 20px;
+}
+#startreset:hover {
+  background-color: #9da0ea;
+}
+#timeremaining {
+  background-color: rgba(181, 235, 36, 0.8);
+  padding: 10px;
+  position: absolute;
+  right: 62px;
+  color: #000;
+  top: 435px;
+  display: none;
+}
+#gmover {
+  height: 200px;
+  width: 500px;
+  background: linear-gradient(#f3ca6b, #f3706c);
+  color: white;
+  text-align: center;
+  font-size: 40px;
+  text-transform: uppercase;
+  position: absolute;
+  top: 100px;
+  z-index: 2;
+  display: none;
+}
+#gmover p {
+  margin-top: 30px;
+}

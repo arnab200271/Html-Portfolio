@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+*{
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+body{
+    height: 100%;
+    font-family: "Quicksand", sans-serif;
+    color: #4f4f4f;
+}
+h1,h2,h3,h4,h5,h6{
+    font-family: "Quicksand", sans-serif;
+    color: #292929;
+}
+ul,li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+/* nav bar */
+.header{
+    position: fixed;
+    height: 100vh;
+    width: 300px;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+}
+.inner_nav_img img{
+    max-width: 100%;
+    height: 130px;
+}
+@media (max-width:990px){
+    .header{
+        position:static;
+        width: 100%;
+        height: auto;
+        border-radius: 0;
+    }
+     .header h1{
+        position: absolute;
+        left: 0;
+        right: 0;
+        margin: auto;
+     }
+}
+/* <============Main Area Start=============> */
+.main_area{
+    margin-left: 300px;
+    min-height: 300px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.main_container{
+    max-width: 100%;
+    text-align: center;
+}
+
+.input_box{
+    width: 400px;
+    padding: 10px ;
+}
+ .input_form{
+    padding: 10px 12px !important;
+    border-radius: 5px !important;
+    min-height: 55px;
+}
+.input_form:focus{
+    color: unset !important;
+    border-color: unset !important;
+    box-shadow: unset !important;
+}
+.button_form{
+    display: inline-block;
+    width: 150px;
+    background-color: rgb(39, 97, 241);
+    color: white;
+    padding: 12px;
+    border: none;
+    font-size: 20px;
+    border-radius: 5px;
+}
+.blog_post img{
+    max-width: 110px;
+}
+.blog_post .para{
+    color: #4d4b4bc9;
+    font-size: 21px;
+    text-align: left;
+}
+.blog_post h3 a{
+    color: #232323;
+    text-decoration: none;
+}
+.blog_post h3 a:hover{
+    color: rgb(12, 121, 237);
+    text-decoration: underline;
+}
+.meta span{
+    color: #4d4b4bc9;
+}
+/* <=============About Section==========> */
+.about_me{
+    margin-left: 300px;
+}
+.my_about{
+    max-width: 100%;
+}
+.my_about .para{
+    font-size: 21px;
+    color: #4d4b4bc9;
+}
+/* <========Blog page======> */
+.blog_page{
+    margin-left: 300px;
+}
+.main_content{
+    max-width: 100%;
+}
+.blog_page .para{
+    font-size: 21px;
+    color: #4d4b4bc9;
+    margin-top: 20px;
+    padding: 5px;
+}
+/* <================Contact Page==========> */
+.map_section{
+    margin-left: 300px;
+}
+@media (max-width:990px){
+    .main_area{
+    margin-left: 0;
+    }
+    .about_me{
+        margin-left: 0;
+    }
+    .blog_page{
+        margin-left: 0;
+    }
+    .map_section{
+        margin-left: 0;
+    }
+}

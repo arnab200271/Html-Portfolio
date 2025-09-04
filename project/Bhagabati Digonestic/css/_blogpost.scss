@@ -1,0 +1,86 @@
+.blog {
+  margin: 50px 0 50px 0;
+  height: auto;
+  width: 100%;
+  background-color: $bg_light;
+  padding: 50px 0 50px 0;
+}
+.bg_holder_blog {
+  background-image: url(../img/dot-bg.png);
+  background-position: top left;
+  background-size: auto;
+  background-repeat: no-repeat;
+  margin: 10px 0 0 0;
+}
+.header_blog {
+  background-image: url(../img/blog-post.png);
+}
+.header_blog .blog_text {
+  font-size: 33px;
+  color: $primari;
+  font-weight: 700;
+  line-height: 1.2em;
+  text-transform: uppercase;
+}
+.card_body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  height: 200px;
+  width: 100%;
+  gap: 10px;
+  padding: 10px 0 5px 15px;
+  background-color: $White;
+  border-radius: 15px;
+}
+.card_body .card_body_text {
+  font-size: 18px;
+  line-height: 1.2em;
+  color: $primari;
+  max-width: 400px;
+}
+.card_body .text_link {
+  color: $light_gray;
+}
+.card_body .text_link:hover {
+  color: $second_color;
+  text-decoration: underline;
+}
+.card_item img{
+  transition: .5s;
+  position: relative;
+}
+.card_item img:hover{
+  transform: scale(1.3);
+}
+// <=========Blog post card_iteam=============>
+.get_update {
+  background-color: $primari;
+  padding: 100px 0 80px 0;
+  position: relative;
+}
+.bg_holder_three {
+  position: absolute;
+  right: 20px;
+  top: 18px;
+}
+.get_update .button_sub {
+  padding: 15px;
+  background-color: $White;
+  border-radius: 10px;
+  display: inline-block;
+  width: 133px;
+  text-align: center;
+  font-size: 16px;
+  color: $gray_color;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+// <============End============>
+@media screen and (max-width: 575px){
+  .get_update .button_sub{
+    width: 100%;
+    margin-top: 15px;
+  }
+}
